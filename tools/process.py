@@ -21,15 +21,22 @@ bpy.ops.object.join()
 ob=bpy.context.view_layer.objects.active
 for o in list(bpy.data.objects):
     if o!=ob: bpy.data.objects.remove(o)
-n=len(ob.data.polygons)
-if n>target:
-    m=ob.modifiers.new('d','DECIMATE'); m.ratio=target/n
-    bpy.ops.object.modifier_apply(modifier='d')
 # normalize: center xz, bottom at 0 (blender z-up), longest side=1
 bb=[ob.matrix_world@mathutils.Vector(c) for c in ob.bound_box]
 mn=mathutils.Vector([min(v[i] for v in bb) for i in range(3)]); mx=mathutils.Vector([max(v[i] for v in bb) for i in range(3)])
 size=max(mx-mn); c=(mn+mx)/2
 ob.data.transform(mathutils.Matrix.Scale(1/size,4)@mathutils.Matrix.Translation(-mathutils.Vector((c.x,c.y,mn.z))))
+# weld coincident vertices (e.g. disconnected triangle-soup exports) before decimating
+before_v=len(ob.data.vertices)
+bpy.ops.object.mode_set(mode='EDIT')
+bpy.ops.mesh.select_all(action='SELECT')
+bpy.ops.mesh.remove_doubles(threshold=1e-5)
+bpy.ops.object.mode_set(mode='OBJECT')
+print("WELDED verts", before_v, "->", len(ob.data.vertices))
+n=len(ob.data.polygons)
+if n>target:
+    m=ob.modifiers.new('d','DECIMATE'); m.ratio=target/n
+    bpy.ops.object.modifier_apply(modifier='d')
 bpy.ops.object.shade_smooth()
 for img in bpy.data.images:
     if img.size[0]>texmax: img.scale(texmax,texmax)
