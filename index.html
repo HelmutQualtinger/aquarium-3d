@@ -373,10 +373,14 @@ function scatterBlades(geo, mat, clusters, perCluster, hMin, hMax, spread) {
   let k = 0;
   for (const [cx, cz] of clusters) for (let i = 0; i < perCluster; i++) {
     const r = Math.sqrt(Math.random()) * spread, a = Math.random() * Math.PI * 2;
-    const x = THREE.MathUtils.clamp(cx + Math.cos(a) * r, XMIN + 0.01, XMAX - 0.01), z = THREE.MathUtils.clamp(cz + Math.sin(a) * r * 0.7, ZMIN + 0.01, ZMAX - 0.02);
+    // keep blades (incl. sway) inside the glass and below the water surface
+    const mg = 0.02 + hMax * 0.12;
+    const x = THREE.MathUtils.clamp(cx + Math.cos(a) * r, XMIN + mg, XMAX - mg), z = THREE.MathUtils.clamp(cz + Math.sin(a) * r * 0.7, ZMIN + mg, ZMAX - mg);
     p.set(x, sandH(x, z) - 0.004, z);
+    const h = Math.min(rand(hMin, hMax), TANK.water - 0.04 - p.y); s.set(1, h, 1);
     e.set(rand(-0.12, 0.12), Math.random() * Math.PI, rand(-0.12, 0.12)); q.setFromEuler(e);
-    const h = rand(hMin, hMax); s.set(1, h, 1);
+    const tip = new THREE.Vector3(0, h, 0).applyQuaternion(q).add(p);
+    if (tip.x < XMIN + mg || tip.x > XMAX - mg || tip.z < ZMIN + mg || tip.z > ZMAX - mg) { e.x = e.z = 0; q.setFromEuler(e); }
     im.setMatrixAt(k++, m.compose(p, q, s));
   }
   im.receiveShadow = true; im.frustumCulled = false;
@@ -611,8 +615,13 @@ async function main() {
     const n = clusters.length * per; const im = new THREE.InstancedMesh(geometry, mat, n);
     const m = new THREE.Matrix4(); let k = 0;
     for (const [cx, cz] of clusters) for (let i = 0; i < per; i++) {
-      const x = cx + rand(-0.06, 0.06), z = cz + rand(-0.04, 0.04), s = rand(sMin, sMax);
-      m.compose(new THREE.Vector3(x, sandH(x, z) - 0.01, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rand(-0.1, 0.1), rand(0, 6.28), rand(-0.1, 0.1))), new THREE.Vector3(s, s, s));
+      // radius of the model footprint + sway (uAmp 0.16 at the tip) + tilt, kept away from the glass
+      let s = rand(sMin, sMax);
+      const mg = s * 0.25 + s * 0.16 + s * 0.1 + 0.02;
+      const x = THREE.MathUtils.clamp(cx + rand(-0.06, 0.06), XMIN + mg, XMAX - mg), z = THREE.MathUtils.clamp(cz + rand(-0.04, 0.04), ZMIN + mg, ZMAX - mg);
+      const y = sandH(x, z) - 0.01;
+      s = Math.min(s, TANK.water - 0.05 - y);
+      m.compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rand(-0.1, 0.1), rand(0, 6.28), rand(-0.1, 0.1))), new THREE.Vector3(s, s, s));
       im.setMatrixAt(k++, m);
     }
     im.castShadow = true; im.receiveShadow = true; im.frustumCulled = false; scene.add(im);

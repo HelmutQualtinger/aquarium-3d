@@ -3,3 +3,5 @@ models/
 screenshots/
 .DS_Store
 Gemini_Generated_Image_*
+prompt.md
+prompt.html
