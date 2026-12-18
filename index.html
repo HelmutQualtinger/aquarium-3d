@@ -952,5 +952,8 @@ addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; cam
 if (location.protocol === 'file:') showErr('This page has to be served over http (browsers block loading 3D models from file://).\nStart a server in the folder:  python3 -m http.server 8765  and open http://localhost:8765/');
 main().catch(e => { showErr('Error: ' + (e.stack || e)); console.error(e); });
 </script>
+<!-- visitor counting (GoatCounter) -->
+<script data-goatcounter="https://helmutqualtinger.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
