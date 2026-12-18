@@ -14,7 +14,7 @@ Interaktives 3D-Aquarium im Browser, gebaut mit [Three.js](https://threejs.org/)
 
 ### Bewohner
 
-- **Oktopus** – 3D-Scan eines Langarm-Oktopus; Arme bewegen sich, Körper atmet, kriecht über den Sand
+- **Oktopus** – 3D-Scan eines Langarm-Oktopus; schwimmt schnell mit wellenden, nachgezogenen Armen und weicht Steinen und Wurzel aus
 - **Languste** – 3D-Scan einer Japanischen Languste; läuft am Boden, Antennen bewegen sich
 - **Guppy-Schwarm** – animierte Männchen in mehreren Farbvarianten und graue Weibchen, Schwarmverhalten
 - **Zebrabärblinge** – prozedural erzeugt, blau-goldene Längsstreifen, eigener Schwarm
@@ -91,7 +91,7 @@ Acquario 3D interattivo nel browser, realizzato con [Three.js](https://threejs.o
 
 ### Abitanti
 
-- **Polpo** – scansione 3D di un polpo dalle braccia lunghe; braccia in movimento, corpo che respira, striscia sulla sabbia
+- **Polpo** – scansione 3D di un polpo dalle braccia lunghe; nuota veloce con le braccia ondeggianti al seguito ed evita rocce e radice
 - **Aragosta** – scansione 3D di un'aragosta giapponese; cammina sul fondo, antenne in movimento
 - **Banco di guppy** – maschi animati in diverse varianti di colore e femmine grigie, comportamento di banco
 - **Pesci zebra (Danio rerio)** – generati proceduralmente, strisce longitudinali blu e oro, banco separato
