@@ -54,6 +54,7 @@
   Scallop: <a href="https://sketchfab.com/3d-models/1ec6b6d013c5439bb9dc3002788d9921" target="_blank">"Scallop Shell"</a> by RISD Nature Lab, CC BY 4.0<br>
   Octopus: <a href="https://sketchfab.com/3d-models/acf183a0a0214b58b86b6ad2eeb2eefb" target="_blank">"Long Arm Octopus, Octopus minor"</a> by ffish.asia / floraZia.com, CC0<br>
   Lobster: <a href="https://sketchfab.com/3d-models/29a12f949a53493698568cd76baea8cc" target="_blank">"Japanese Spiny Lobster"</a> by ffish.asia / floraZia.com, CC0<br>
+  Cat: <a href="https://sketchfab.com/3d-models/6d82596b5db94f7b9093814a4a88caa9" target="_blank">"Bengal Cat"</a> by ItsKrish7, CC BY 4.0<br>
   Models were decimated and re-textured for real-time use. Zebrafish, sand, rocks, wood, grasses, water and light are procedural.
 </div>
 <div id="err"></div>
@@ -553,7 +554,7 @@ class School {
 const manager = new THREE.LoadingManager();
 manager.onProgress = (u, l, t) => { document.getElementById('prog').textContent = Math.round(l / t * 100) + '%'; };
 const loader = new GLTFLoader(manager);
-const MODELS = ['guppy_male.glb', 'guppy_female.glb', 'seaweed.glb', 'seaweed2.glb', 'octopus.glb', 'lobster.glb', 'shell.glb'];
+const MODELS = ['guppy_male.glb', 'guppy_female.glb', 'seaweed.glb', 'seaweed2.glb', 'octopus.glb', 'lobster.glb', 'shell.glb', 'cat.glb'];
 let fileLoaded = 0;
 function b64ToBuffer(b64) {
   const bin = atob(b64), len = bin.length, bytes = new Uint8Array(len);
@@ -600,7 +601,7 @@ function litFromScan(mat, rough = 0.6) {
 const HUE_GLSL = 'uniform float uHue; uniform float uSat; vec3 hueShift(vec3 c, float a){ const vec3 k = vec3(0.57735); float ca = cos(a); vec3 r = c*ca + cross(k,c)*sin(a) + k*dot(k,c)*(1.0-ca); float l = dot(r, vec3(0.299,0.587,0.114)); return mix(vec3(l), r, uSat); }';
 
 async function main() {
-  const [gMale, gFemale, gWeed, gWeed2, gOcto, gLob, gShell] = await Promise.all(MODELS.map(load));
+  const [gMale, gFemale, gWeed, gWeed2, gOcto, gLob, gShell, gCat] = await Promise.all(MODELS.map(load));
 
   scene.add(buildTank());
   scene.add(buildSand());
@@ -850,10 +851,67 @@ async function main() {
   bP.onclick = () => { paused = !paused; bP.textContent = paused ? 'Play' : 'Pause'; };
   bC.onclick = () => { const c = document.getElementById('credits'); c.style.display = c.style.display === 'block' ? 'none' : 'block'; };
 
+  // ------------------------------------------------ cat on a side table, watching the guppy school
+  const cat = (() => {
+    const CAT_H = 0.34, TABLE_X = 1.2;
+    const table = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.78, 0.5), new THREE.MeshStandardMaterial({ color: 0x15110d, roughness: 0.55, fog: false }));
+    table.position.set(TABLE_X, -0.39 - 0.001, 0.02); table.receiveShadow = table.castShadow = true; scene.add(table);
+    const uYaw = { value: 0 }, uPitch = { value: 0 };
+    // neck pivot / head direction in model space (height normalised to 1, face towards +Z)
+    const PIV = new THREE.Vector3(-0.14, 0.68, 0.10);
+    const { geometry, material } = bakedGeometry(gCat);
+    const mat = material.clone(); mat.fog = false;
+    patchMaterial(mat, {
+      key: 'cat', caustic: 0.0, uniforms: { uYaw, uPitch },
+      vHead: 'uniform float uYaw; uniform float uPitch;',
+      vDeform: `
+        vec3 cP = vec3(${PIV.x.toFixed(3)}, ${PIV.y.toFixed(3)}, ${PIV.z.toFixed(3)});
+        float cw = smoothstep(-0.03, 0.10, dot(transformed - cP, vec3(0.0, 0.7071, 0.7071)));
+        float ya = uYaw * cw, pa = uPitch * cw;
+        mat3 cRy = mat3(cos(ya), 0.0, -sin(ya), 0.0, 1.0, 0.0, sin(ya), 0.0, cos(ya));
+        mat3 cRx = mat3(1.0, 0.0, 0.0, 0.0, cos(pa), -sin(pa), 0.0, sin(pa), cos(pa));
+        mat3 cR = cRy * cRx;
+        // breathing (chest / flanks only)
+        float cb = (1.0 - cw) * smoothstep(0.12, 0.35, transformed.y) * (1.0 - smoothstep(0.45, 0.62, transformed.y));
+        transformed.xz *= 1.0 + 0.012 * sin(uTime * 1.7) * cb;
+        transformed = cP + cR * (transformed - cP);
+        #ifndef FLAT_SHADED
+          vNormal = normalize(normalMatrix * (cR * objectNormal));
+        #endif`
+    });
+    const mesh = new THREE.Mesh(geometry, mat); mesh.castShadow = true; mesh.receiveShadow = true;
+    const grp = new THREE.Group(); grp.add(mesh);
+    grp.scale.setScalar(CAT_H);
+    grp.position.set(TABLE_X + 0.02, 0.0, 0.06);
+    const baseYaw = -Math.PI / 2; grp.rotation.y = baseYaw;   // face the tank (-X)
+    scene.add(grp);
+    const lamp = new THREE.PointLight(0xffd9a8, 1.6, 2.2, 2); lamp.position.set(TABLE_X + 0.25, 0.75, 0.55); scene.add(lamp);
+    return { grp, uYaw, uPitch, PIV, baseYaw, body: 0, yaw: 0, pitch: 0, look: new THREE.Vector3(), tmp: new THREE.Vector3() };
+  })();
+
+  function updateCat(dt) {
+    const c = cat;
+    // look target = centre of the guppy school
+    c.look.set(0, 0, 0);
+    for (const f of guppySchool.fish) c.look.add(f.pos);
+    c.look.multiplyScalar(1 / guppySchool.fish.length);
+    c.grp.updateMatrixWorld();
+    const v = c.grp.worldToLocal(c.tmp.copy(c.look)).sub(c.PIV);
+    let yawT = Math.atan2(v.x, v.z), pitchT = Math.atan2(v.y, Math.hypot(v.x, v.z));
+    // body slowly turns along when the head is turned far
+    const bodyT = THREE.MathUtils.clamp(c.body + yawT * 0.35, -0.6, 0.6);
+    c.body += (bodyT - c.body) * (1 - Math.exp(-dt * 0.4));
+    c.grp.rotation.y = c.baseYaw + c.body;
+    yawT = THREE.MathUtils.clamp(yawT, -1.1, 1.1); pitchT = THREE.MathUtils.clamp(pitchT, -0.45, 0.55);
+    const k = 1 - Math.exp(-dt * 5);
+    c.yaw += (yawT - c.yaw) * k; c.pitch += (pitchT - c.pitch) * k;
+    c.uYaw.value = c.yaw; c.uPitch.value = c.pitch;
+  }
+
   // camera presets for testing / quick views
   const presets = {
     front: [[0, 0.42, 2.25], [0, 0.3, 0]], close: [[0.15, 0.24, 0.85], [-0.05, 0.18, 0]],
-    top: [[0, 1.3, 1.15], [0, 0.15, 0]], side: [[2.0, 0.45, 1.0], [0, 0.3, 0]], low: [[-0.5, 0.12, 0.9], [0, 0.22, -0.1]] };
+    top: [[0, 1.3, 1.15], [0, 0.15, 0]], cat: [[1.75, 0.35, 0.9], [0.7, 0.2, 0]], side: [[2.0, 0.45, 1.0], [0, 0.3, 0]], low: [[-0.5, 0.12, 0.9], [0, 0.22, -0.1]] };
   const cp = presets[params.get('cam')]; if (cp) { camera.position.set(...cp[0]); controls.target.set(...cp[1]); }
   const focus = params.get('focus');
   if (params.get('rotate') === '1') bR.onclick();
@@ -922,6 +980,7 @@ async function main() {
     guppySchool.update(dt, [octoObs]);
     for (const f of guppySchool.fish) { f.obj.position.copy(f.pos); f.obj.quaternion.copy(f.q); f.mixer.update(dt * (0.6 + f.speed * 9)); }
     zebraSchool.update(dt, [octoObs]);
+    updateCat(dt);
     zebraSchool.fish.forEach((f, i) => { tmpM.compose(f.pos, f.q, tmpV.setScalar(zScale[i])); zebras.setMatrixAt(i, tmpM); });
     zebras.instanceMatrix.needsUpdate = true;
 
@@ -953,6 +1012,7 @@ async function main() {
     else if (focus === 'shell') { p = scallop.outer.position.clone().add(new THREE.Vector3(0, 0.01, 0)); off.set(0.05, 0.07, 0.17); }
     else if (focus === 'guppy') { p = guppySchool.fish[0].pos; off.set(0.03, 0.01, 0.12); }
     else if (focus === 'zebra') { p = zebraSchool.fish[0].pos; off.set(0.0, 0.02, 0.12); }
+    else if (focus === 'cat') { p = cat.grp.position.clone().add(new THREE.Vector3(0, 0.25, 0)); off.set(0.25, 0.08, 0.55); }
     if (p) { controls.target.copy(p); camera.position.copy(p).add(off); }
   }
 

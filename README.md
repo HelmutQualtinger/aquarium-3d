@@ -19,6 +19,7 @@ Interaktives 3D-Aquarium im Browser, gebaut mit [Three.js](https://threejs.org/)
 - **Guppy-Schwarm** – animierte Männchen in mehreren Farbvarianten und graue Weibchen, Schwarmverhalten
 - **Zebrabärblinge** – prozedural erzeugt, blau-goldene Längsstreifen, eigener Schwarm
 - **Lebende Jakobsmuschel** – öffnet und schließt sich, blaue Augen am Mantelrand
+- **Katze** – sitzt auf einem Beistelltisch neben dem Becken und folgt dem Guppy-Schwarm mit dem Blick; atmet, dreht bei großen Kopfwinkeln langsam den Körper mit
 - **Pflanzen** – Seegras-Modelle und Vallisnerien, wiegen sich in der Strömung
 
 Dazu: Sand mit Rippeln, Steine, Wurzel, Wasseroberfläche von unten, Lichtmuster (Kaustiken), Lichtstrahlen, Luftblasen und Schwebeteilchen.
@@ -38,8 +39,8 @@ Dazu: Sand mit Rippeln, Steine, Wurzel, Wasseroberfläche von unten, Lichtmuster
 
 | Parameter | Werte | Wirkung |
 |---|---|---|
-| `cam` | `front`, `close`, `top`, `side`, `low` | Startansicht |
-| `focus` | `octopus`, `lobster`, `shell`, `guppy`, `zebra` | Kamera folgt einem Tier |
+| `cam` | `front`, `close`, `top`, `side`, `low`, `cat` | Startansicht |
+| `focus` | `octopus`, `lobster`, `shell`, `guppy`, `zebra`, `cat` | Kamera folgt einem Tier |
 | `rotate` | `1` | Automatische Drehung beim Start |
 
 Beispiel: `https://helmutqualtinger.github.io/aquarium-3d/?focus=octopus`
@@ -80,6 +81,7 @@ blender -b --factory-startup -P tools/process.py -- <quelle.glb> assets/<ziel.gl
 | [Scallop Shell](https://sketchfab.com/3d-models/1ec6b6d013c5439bb9dc3002788d9921) | RISD Nature Lab | CC BY 4.0 |
 | [Long Arm Octopus, Octopus minor](https://sketchfab.com/3d-models/acf183a0a0214b58b86b6ad2eeb2eefb) | ffish.asia / floraZia.com | CC0 |
 | [Japanese Spiny Lobster](https://sketchfab.com/3d-models/29a12f949a53493698568cd76baea8cc) | ffish.asia / floraZia.com | CC0 |
+| [Bengal Cat](https://sketchfab.com/3d-models/6d82596b5db94f7b9093814a4a88caa9) | ItsKrish7 | CC BY 4.0 |
 
 Zebrabärblinge, Vallisnerien, Steine, Sand und Wasser sind prozedural im Code erzeugt.
 
@@ -96,6 +98,7 @@ Acquario 3D interattivo nel browser, realizzato con [Three.js](https://threejs.o
 - **Banco di guppy** – maschi animati in diverse varianti di colore e femmine grigie, comportamento di banco
 - **Pesci zebra (Danio rerio)** – generati proceduralmente, strisce longitudinali blu e oro, banco separato
 - **Capasanta viva** – si apre e si chiude, occhi blu sul bordo del mantello
+- **Gatto** – seduto su un tavolino accanto all'acquario, segue con lo sguardo il banco di guppy; respira e, se deve girare molto la testa, ruota lentamente anche il corpo
 - **Piante** – modelli di alghe e vallisneria che ondeggiano nella corrente
 
 Inoltre: sabbia con increspature, rocce, radice, superficie dell'acqua vista dal basso, caustiche, raggi di luce, bolle d'aria e particelle in sospensione.
@@ -115,8 +118,8 @@ Inoltre: sabbia con increspature, rocce, radice, superficie dell'acqua vista dal
 
 | Parametro | Valori | Effetto |
 |---|---|---|
-| `cam` | `front`, `close`, `top`, `side`, `low` | Vista iniziale |
-| `focus` | `octopus`, `lobster`, `shell`, `guppy`, `zebra` | La telecamera segue un animale |
+| `cam` | `front`, `close`, `top`, `side`, `low`, `cat` | Vista iniziale |
+| `focus` | `octopus`, `lobster`, `shell`, `guppy`, `zebra`, `cat` | La telecamera segue un animale |
 | `rotate` | `1` | Rotazione automatica all'avvio |
 
 Esempio: `https://helmutqualtinger.github.io/aquarium-3d/?focus=octopus`
@@ -157,5 +160,6 @@ blender -b --factory-startup -P tools/process.py -- <sorgente.glb> assets/<desti
 | [Scallop Shell](https://sketchfab.com/3d-models/1ec6b6d013c5439bb9dc3002788d9921) | RISD Nature Lab | CC BY 4.0 |
 | [Long Arm Octopus, Octopus minor](https://sketchfab.com/3d-models/acf183a0a0214b58b86b6ad2eeb2eefb) | ffish.asia / floraZia.com | CC0 |
 | [Japanese Spiny Lobster](https://sketchfab.com/3d-models/29a12f949a53493698568cd76baea8cc) | ffish.asia / floraZia.com | CC0 |
+| [Bengal Cat](https://sketchfab.com/3d-models/6d82596b5db94f7b9093814a4a88caa9) | ItsKrish7 | CC BY 4.0 |
 
 Pesci zebra, vallisneria, rocce, sabbia e acqua sono generati proceduralmente nel codice.
