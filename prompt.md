@@ -4,6 +4,10 @@ create 3d aquarium with extremly highlevel model fish. an octupus, lobster, a sc
 
 ## User
 
+[Request interrupted by user]
+
+## User
+
 how long
 
 ## Assistant
@@ -57,7 +61,6 @@ drwxrwxrwt  84 root         wheel    2688 Dec 18 19:29 ..
 -rw-r--r--@  1 haraldbeker  wheel  110623 Dec 18 19:29 lobster.json
 -rw-r--r--@  1 haraldbeker  wheel  118720 Dec 18 19:29 octopus.json
 -rw-r--r--@  1 haraldbeker  wheel   31214 Dec 18 19:29 zebrafish.json
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
 ```
 
@@ -129,7 +132,6 @@ Terminal:
   a3adf1764976445ca42da579d12fadf6 | Comparative Vertebrate Leptin Structures | CC Attribution         | faces 729244 | anim 0 | likes 0 | zirzow
   a491b7a71a524f33bd93e4ba0d75edf6 | 5dpf zebrafish cephalic vasculature      | CC Attribution         | faces 1129836 | anim 0 | likes 0 | Vishruth.Venkat
   f5684fc39f2149aaa7830431ab15aca0 | Zebrafish Jaw                            | CC Attribution-NonComm | faces 574256 | anim 0 | likes 0 | Francesco_Turci
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
 ```
 
@@ -232,10 +234,13 @@ Terminal:
   3f11b36110704b38abafc624a8e99d9c | Claret Wiggle Seaweed                    | CC Attribution | f 17914 | anim 0 | ♥178 | Blaret
   d97c596b189845b681cc8eef8a3ab429 | Sea Weed                                 | CC Attribution | f 864 | anim 1 | ♥162 | rkuhlf
 == b_zebra_danio.json
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
 ```
 
+
+## User
+
+[Request interrupted by user]
 
 ## User
 
@@ -286,6 +291,7 @@ Terminal:
 /Users/haraldbeker/Downloads/maobibel.zip
 /Users/haraldbeker/Downloads/paris_the_city_of_love (1).zip
 /Users/haraldbeker/Downloads/schnecke-zickzack-9deg-6.0w.glb
+
 ```
 
 
@@ -628,7 +634,6 @@ shell_top.png
 zebrafish_front.png
 zebrafish_side.png
 zebrafish_top.png
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
 ```
 
@@ -751,7 +756,6 @@ Terminal:
 == c_zebra_fish.json
   a4beaa82a7c942ab9e6eb9447150eb8f | Quick little kissy-face Zebra Fish         | CC Attribution | f 1459 | anim 0 | ♥21
   4bb0e687e77c4a0c9ee373dc70e8fd20 | Model 113 - Zebra Shark - Mesh only        | CC Attribution | f 90688 | anim 0 | ♥9
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
 ```
 
@@ -937,8 +941,12 @@ Status: Completed
 
 Terminal:
 ```
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
+
+
+
+
+
 ```
 
 
@@ -1029,6 +1037,11 @@ Status: Completed
 Terminal:
 ```
 BBOX (-0.0141, -0.0164, -0.014) (0.0109, 0.0281, 0.0087)
+
+
+
+
+
 ```
 
 
@@ -1049,6 +1062,9 @@ Terminal:
 Exit code 1
 BBOX (-2.0529, -2.9749, -2.306) (0.8688, 5.1844, 2.4545)
 npm error npx canceled due to missing packages and no YES option: ["playwright@1.66.1"]
+
+
+
 ```
 
 
@@ -1095,6 +1111,10 @@ a6e8afbc35604438bbd4fba04e866025 | Octopus with Textured Reddish-Brown Skin | Pi
 29a12f949a53493698568cd76baea8cc | CC0 イセエビ 🦞 ♀ Japanese Spiny Lobster | ffish.asia / floraZia.com | ffishAsia-and-floraZia | CC0 Public Domain
 ```
 
+
+## User
+
+[Request interrupted by user]
 
 ## User
 
@@ -1199,7 +1219,6 @@ c2eb0bf1c95e40aea3eb2470711e4913 | alex lion low poly rigged mixamo             
 10abf80ebd58459bab35026a22b09d5e | Sea Lion                                      | CC Attribution   | f 51715 | anim 4 | ♥0 | ghosttacticsb03
 2733f5754aba4eb0b885cc292fa460ab | Lynx Liger Rebellion                          | CC Attribution   | f 23114 | anim 1 | ♥34 | angelo raffaele catalano
 1e846f8989b44d26874e2482e0f90876 | Lion run                                      | CC Attribution   | f 19154 | anim 1 | ♥7 | Walter Araujo
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
 ```
 
@@ -1222,8 +1241,12 @@ Status: Completed
 
 Terminal:
 ```
-
 Shell cwd was reset to /Users/haraldbeker/Aquarium
+
+
+
+
+
 ```
 
 
@@ -1287,6 +1310,10 @@ Terminal:
 ```
 Python  35794 haraldbeker    3u  IPv4 0xc7a0f688feb61c68      0t0  TCP 127.0.0.1:8765 (LISTEN)
 200
+
+
+
+
 ```
 
 
@@ -1311,12 +1338,9 @@ Status: Completed
 
 Tool: SendMessage
 
-**Tool Call: SendMessage**
-Status: Completed
+## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
 
-{"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round. If it finishes first, it is resumed with the message and notifies again, so wait for that notification before resending.","pin":{"id":"aab459633bb6c44e1","name":"aab459633bb6c44e1","ref":"5efbd6"}}
-
-Session aab459633bb6c44e1
+User feedback: make the octopus MUCH more active. They viewed the current version at http://localhost:8765/. Specifically: stronger, faster, clearly visible arm curling and waving (bigger amplitude, independent per-arm phases, arm tips curling), the body lifting and settling, frequent crawling/gliding across the sand between rocks (not just short occasional moves). Also occasionally jetting up off the bottom with the arms trailing, then drifting back down, plus visible colour/texture flashes (chromatophore pulses). It should turn to face its direction of travel. Keep it from clipping through rocks or the glass. Verify with screenshots, then carry on with the rest of the task.
 
 ## Assistant
 
@@ -1462,6 +1486,8 @@ total 664
 drwxr-xr-x@  3 haraldbeker  wheel      96 Dec 18 20:18 .
 drwxrwxrwt  91 root         wheel    2912 Dec 18 20:17 ..
 -rw-r--r--@  1 haraldbeker  wheel  336799 Dec 18 20:18 og.png
+
+
 ```
 
 
@@ -1531,6 +1557,8 @@ To https://github.com/HelmutQualtinger/aquarium-3d.git
  * [new branch]      HEAD -> main
 branch 'main' set up to track 'origin/main'.
 https://helmutqualtinger.github.io/aquarium-3d/
+
+
 ```
 
 
@@ -1548,12 +1576,9 @@ built 200
 ```
 
 
-**Tool Call: SendMessage**
-Status: Completed
+## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
 
-{"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round. If it finishes first, it is resumed with the message and notifies again, so wait for that notification before resending.","pin":{"id":"aab459633bb6c44e1","name":"aab459633bb6c44e1","ref":"5efbd6"}}
-
-Session aab459633bb6c44e1
+Heads-up: the project is now a git repo published at https://github.com/HelmutQualtinger/aquarium-3d (GitHub Pages: https://helmutqualtinger.github.io/aquarium-3d/). In index.html I replaced <title>Aquarium</title> with a block of Open Graph/Twitter meta tags and added preview.jpg. Keep those tags if you rewrite the file. Don't commit or push yourself; the main session will do it when you finish. Keep all asset paths relative, so they work on the Pages subpath.
 
 **Tool Call: date "+%d.%m.%Y, %H:%M Uhr"**
 Status: Completed
@@ -1561,6 +1586,11 @@ Status: Completed
 Terminal:
 ```
 18.12.2026, 20:19 Uhr
+
+
+
+
+
 ```
 
 
@@ -1843,15 +1873,15 @@ Terminal:
 c85fa5c Add German and Italian README
 e22783f 3D aquarium: octopus, spiny lobster, guppy and zebrafish schools, living scallop
 18.12.2026, 20:21 Uhr
+
+
+
 ```
 
 
-**Tool Call: SendMessage**
-Status: Completed
+## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
 
-{"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round. If it finishes first, it is resumed with the message and notifies again, so wait for that notification before resending.","pin":{"id":"aab459633bb6c44e1","name":"aab459633bb6c44e1","ref":"5efbd6"}}
-
-Session aab459633bb6c44e1
+README.de.md and README.it.md now exist, committed and pushed. When you write README.md, put this line right under the title: `**English** · [Deutsch](README.de.md) · [Italiano](README.it.md)`. If you change the controls, URL parameters (cam/focus/rotate), credits or animal behaviour, mention it in your final report, so the main session can update the German and Italian versions.
 
 ## Assistant
 
@@ -1877,6 +1907,10 @@ Terminal:
 ```
 Exit code 1
 (eval):1: no matches found: /Users/haraldbeker/.config/*/.env
+
+
+
+
 ```
 
 
@@ -1962,6 +1996,7 @@ Terminal:
 -rw-r--r--@   1 haraldbeker  staff     650028 Dec 18 16:07 ADXL355-microseismic.pdf
 -rw-r--r--@   1 haraldbeker  staff     110202 Dec 18 13:06 eur_log_20261218_1306.csv
 /Users/haraldbeker/Aquarium/preview.jpg
+
 ```
 
 
@@ -1985,6 +2020,8 @@ Terminal:
 <string>:5: DeprecationWarning: LANCZOS is deprecated and will be removed in Pillow 10 (2023-07-01). Use Resampling.LANCZOS instead.
 2688 1512 1411 40
 5e92658 Use Gemini-generated image as social media preview
+
+
 ```
 
 
@@ -1993,12 +2030,9 @@ Status: Completed
 
 `Image`
 
-**Tool Call: SendMessage**
-Status: Completed
+## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
 
-{"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round. If it finishes first, it is resumed with the message and notifies again, so wait for that notification before resending.","pin":{"id":"aab459633bb6c44e1","name":"aab459633bb6c44e1","ref":"5efbd6"}}
-
-Session aab459633bb6c44e1
+preview.jpg is now a Gemini-generated image the user chose, already committed and pushed. Don't overwrite or regenerate preview.jpg. Put any test screenshots in screenshots/ only.
 
 ## Assistant
 
@@ -2022,6 +2056,11 @@ Status: Completed
 
 Terminal:
 ```
+(Bash completed with no output)
+
+
+
+
 
 ```
 
@@ -2035,6 +2074,8 @@ Terminal:
 5e92658 Use Gemini-generated image as social media preview
 c85fa5c Add German and Italian README
 e22783f 3D aquarium: octopus, spiny lobster, guppy and zebrafish schools, living scallop
+
+
 ```
 
 
@@ -2066,8 +2107,13 @@ README.it.md
  M index.html
  M tools/shot.sh
 ?? tools/shot.mjs
+
 ```
 
+
+## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
+
+Change of plan: do NOT write or edit README.md (or README.de.md / README.it.md). The main session now maintains README.md as one bilingual German and Italian document. In your final report, list any changes to the controls, URL parameters, credits or animal behaviour, so it can be updated.
 
 **Tool Call: python3 - <<'EOF'
 de=open('README.de.md').read().split('\n'); it=open('README.it.md').read().split('\n')
@@ -2125,13 +2171,6 @@ Terminal:
 ```
 
 
-**Tool Call: SendMessage**
-Status: Completed
-
-{"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round. If it finishes first, it is resumed with the message and notifies again, so wait for that notification before resending.","pin":{"id":"aab459633bb6c44e1","name":"aab459633bb6c44e1","ref":"5efbd6"}}
-
-Session aab459633bb6c44e1
-
 **Tool Call: Read README.md (1 - 14)**
 Status: Completed
 
@@ -2149,6 +2188,7 @@ Status: Completed
 11	Interaktives 3D-Aquarium im Browser, gebaut mit [Three.js](https://threejs.org/).
 12	
 13	### Bewohner
+14	
 ```
 
 **Tool Call: Read README.md (84 - 91)**
@@ -2162,6 +2202,7 @@ Status: Completed
 88	Acquario 3D interattivo nel browser, realizzato con [Three.js](https://threejs.org/).
 89	
 90	**Live:** https://helmutqualtinger.github.io/aquarium-3d/
+91	
 ```
 
 ## Assistant
@@ -2186,6 +2227,7 @@ Terminal:
  M index.html
  M tools/shot.sh
 ?? tools/shot.mjs
+
 ```
 
 
@@ -2216,6 +2258,8 @@ Terminal:
  tools/shot.sh |   4 +-
  2 files changed, 287 insertions(+), 42 deletions(-)
 done
+
+
 ```
 
 
@@ -2234,6 +2278,9 @@ Terminal:
 3
 ef049a2 Work in progress: more active octopus, scene tuning
 ## main...origin/main
+
+
+
 ```
 
 
@@ -2273,6 +2320,11 @@ Status: Completed
 Terminal:
 ```
 200
+
+
+
+
+
 ```
 
 
@@ -2343,12 +2395,9 @@ Terminal:
 
 Der Bau im Hintergrund hat den Scan-Oktopus durch einen im Code erzeugten ersetzt. Ich gebe ihm die Anweisung, das rückgängig zu machen:
 
-**Tool Call: SendMessage**
-Status: Completed
+## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
 
-{"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round. If it finishes first, it is resumed with the message and notifies again, so wait for that notification before resending.","pin":{"id":"aab459633bb6c44e1","name":"aab459633bb6c44e1","ref":"5efbd6"}}
-
-Session aab459633bb6c44e1
+USER DECISION: remove the procedural octopus. Go back to the original scan-based octopus (octopus.glb, "Long Arm Octopus", with the vertex-shader arm waves and swimming with arms trailing) exactly as in git commit e22783f (`git show e22783f:index.html` has the original octo block, its update code and the credits line). Restore the credits line "Octopus: Long Arm Octopus, Octopus minor by ffish.asia / floraZia.com, CC0" and the footnote (octopus not procedural). Then make it FASTER: roughly double the swim speed and the arm-wave frequency, turn more quickly, and have shorter pauses. Keep everything else you've improved (lobster, fish and so on). Verify with screenshots that it loads with no errors and the octopus is visible and well scaled. Don't commit; the main session does that. Report back when this is done.
 
 ## Assistant
 
@@ -2406,6 +2455,10 @@ Terminal:
 ```
 0ae1d12 Restore scan octopus with faster swimming; fix female guppy textures, lobster, scallop
 18.12.2026, 20:37 Uhr
+
+
+
+
 ```
 
 
@@ -2583,7 +2636,7 @@ Ich habe zwei Ursachen gefunden: Die Vallisnerien ragen mit ihren 0,66 m über d
 </thinking>
 
 **Tool Call: Edit index.html**
-Status: Pending
+Status: Completed
 
 Diff: /Users/haraldbeker/Aquarium/index.html
 ```
@@ -2599,4 +2652,1420 @@ Diff: /Users/haraldbeker/Aquarium/index.html
 
 
 **Tool Call: Edit index.html**
-Status: Pending
+Status: Completed
+
+Diff: /Users/haraldbeker/Aquarium/index.html
+```
+      // radius of the model footprint + sway (uAmp 0.16 at the tip) + tilt, kept away from the glass
+      let s = rand(sMin, sMax);
+      const mg = s * 0.25 + s * 0.16 + s * 0.1 + 0.02;
+      const x = THREE.MathUtils.clamp(cx + rand(-0.06, 0.06), XMIN + mg, XMAX - mg), z = THREE.MathUtils.clamp(cz + rand(-0.04, 0.04), ZMIN + mg, ZMAX - mg);
+      const y = sandH(x, z) - 0.01;
+      s = Math.min(s, TANK.water - 0.05 - y);
+      m.compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rand(-0.1, 0.1), rand(0, 6.28), rand(-0.1, 0.1))), new THREE.Vector3(s, s, s));
+```
+
+
+## Assistant
+
+Jetzt mache ich Testbilder von vorne und von der Seite:
+
+**Tool Call: for v in front side; do "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --screenshot=/tmp/aqshot/p_$v.png --window-size=1200,630 --virtual-time-budget=20000 "http://localhost:8765/?cam=$v" >/dev/null 2>&1; done; python3 -c "
+from PIL import Image
+W=Image.new('RGB',(1200,1260))
+for i,v in enumerate(['front','side']): W.paste(Image.open(f'/tmp/aqshot/p_{v}.png').convert('RGB'),(0,i*630))
+W.save('/tmp/aqshot/plants.png')"**
+Status: Failed
+
+Terminal:
+```
+The user doesn't want to proceed with this tool use. The tool use was rejected (eg. if it was a file edit, the new_string was NOT written to the file). STOP what you are doing and wait for the user to tell you how to proceed. Correction to the text above: this call was stopped while running, not refused before it ran. It may have run in part or in full, and its changes may have been written. No permission prompt was involved. Work it started elsewhere (a remote command, a background process) may still be running, so check before starting the same work again. The instruction to stop and wait still stands.
+```
+
+
+**Tool Call: Read /tmp/aqshot/plants.png**
+Status: Failed
+
+```
+The user doesn't want to proceed with this tool use. The tool use was rejected (eg. if it was a file edit, the new_string was NOT written to the file). STOP what you are doing and wait for the user to tell you how to proceed.
+```
+
+## User
+
+[Request interrupted by user for tool use]
+
+## User
+
+erzeuge html aus prompt.md das html soll compact aber aufklappbar sein
+
+**Tool Call: ls -la prompt.md 2>/dev/null || find ~/Aquarium ~/Downloads ~/Desktop -maxdepth 2 -iname "prompt*.md" 2>/dev/null**
+Status: Completed
+
+Terminal:
+```
+-rw-r--r--@ 1 haraldbeker  staff  140723 Dec 18 20:38 prompt.md
+
+
+
+
+
+```
+
+
+**Tool Call: wc -l prompt.md && grep -nE "^#{1,6} " prompt.md | head -60 && grep -cE "^#{1,6} " prompt.md**
+Status: Completed
+
+Terminal:
+```
+    2602 prompt.md
+1:## User
+5:## User
+9:## Assistant
+25:## User
+240:## User
+244:## Assistant
+275:## User
+292:## Assistant
+313:## User
+348:## Assistant
+494:## Assistant
+508:# drop tiny helper meshes (cube bases etc.)
+515:# apply transforms, join
+530:# normalize: center xz, bottom at 0 (blender z-up), longest side=1
+577:## Assistant
+641:## Assistant
+950:## Assistant
+1060:## Assistant
+1099:## User
+1103:## Assistant
+1124:## User
+1128:## Message from `191ba1b9-7886-4228-a060-21d257de7700` to `aab459633bb6c44e1`
+1147:## Assistant
+1153:## User
+1157:## Assistant
+1163:## User
+1235:## Assistant
+1252:## User
+1256:## Assistant
+1264:## User
+1293:## Assistant
+1305:## User
+1321:## Assistant
+1334:## User
+1338:## Assistant
+1344:## User
+1388:# Raw Sketchfab downloads (248 MB) – processed versions live in assets/
+1396:## Assistant
+1411:## User
+1473:## Assistant
+1567:## Assistant
+1581:## User
+1585:## Assistant
+1591:## User
+1654:## Assistant
+1663:# 3D-Aquarium
+1673:## Bewohner
+1684:## Bedienung
+1695:### URL-Parameter
+1705:## Lokal starten
+1716:## Projektstruktur
+1731:## Quellenangaben
+1752:# Acquario 3D
+1762:## Abitanti
+1773:## Comandi
+1784:### Parametri URL
+1794:## Avvio in locale
+1805:## Struttura del progetto
+1820:## Crediti
+1856:## Assistant
+84
+```
+
+
+**Tool Call: sed -n 1,40p prompt.md; echo ----; sed -n 240,300p prompt.md | cut -c1-160; python3 -c "import markdown; print('markdown', markdown.__version__)"; which pandoc**
+Status: Completed
+
+Terminal:
+```
+## User
+
+create 3d aquarium with extremly highlevel model fish. an octupus, lobster, a school of guppy and zebra fish. plant, living shell
+
+## User
+
+how long
+
+## Assistant
+
+18.12.2026, 19:29 Uhr
+
+It depends on how realistic you want the animals to look:
+
+| Option | What you get | Time |
+|---|---|---|
+| **A. Procedural Three.js** (one HTML file, no downloads) | Octopus with moving tentacles, lobster with jointed legs and antennae, a school of guppies with colourful tails, a school of zebrafish with stripes, swaying plants, a shell that opens and closes, caustic light, bubbles, orbit camera | **About 15–25 min** for me to build, then a few rounds of tweaks |
+| **B. Downloaded 3D models** (glTF from Sketchfab or similar, loaded into Three.js) | Much more realistic, textured animals | **About 1–2 h**, because I have to find models with suitable licences and rig or animate them. You may need to download some of them yourself if they need a login. |
+| **C. Blender / Unreal** | Near-photoreal render or scene | Several hours to days. That's beyond a quick build. |
+
+I'd start with **A**: it runs right away in your browser from `/Users/haraldbeker/Aquarium/index.html`. Since every model is built in code, it will look detailed and stylised, not photoreal. Later we can swap individual animals for downloaded models (option B).
+
+Should I start building option A now?
+
+## User
+
+b
+
+**Tool Call: ls -la; which node npm python3 blender gltf-transform 2>/dev/null**
+Status: Failed
+
+Terminal:
+```
+Exit code 1
+total 0
+drwxr-xr-x@   2 haraldbeker  staff     64 Dec 18 19:26 .
+drwxr-xr-x@ 395 haraldbeker  staff  12640 Dec 18 19:29 ..
+/opt/homebrew/bin/node
+/opt/homebrew/bin/npm
+/Library/Frameworks/Python.framework/Versions/3.11/bin/python3
+----
+## User
+
+how long
+
+## Assistant
+
+18.12.2026, 19:30 Uhr
+
+About **1 to 1.5 hours more**. Here is where it stands:
+
+**Done (about 1 min):** I searched Sketchfab and found usable models, all free to use if the author is credited:
+- **Octopus:** "CC0 Long Arm Octopus" (scan, 700k faces, no animation; I'd animate it)
+- **Lobster:** "American Lobster" scans by Joseph.G.Kunkel
+- **Guppies:** "Guppy ♀" (already animated) or "Guppy Fish" by BlueMesh (also animated)
+- **Plants:** "Claret Tall Seaweed" and "Claret Wiggle Seaweed", "Pond Weed"
+- **Shell:** "Scallop Shell" (RISD), "Fluted Giant Clam Shell"
+- **Zebrafish:** I found no good model. I'll take a guppy model and give it zebrafish stripes and a zebrafish body shape, or build it in code.
+
+**Blocker:** Sketchfab only allows downloads when you're logged in. You have two ways to unblock it:
+1. Give me your **Sketchfab API token** (sketchfab.com → Settings → Password & API) and I'll download everything automatically.
+2. Or download about 6 `.glb` files yourself into `~/Aquarium/models/`. I'll send you the links.
+
+**Remaining work once the models are here:**
+
+| Step | Time |
+|---|---|
+| Shrink the scans with Blender (700k–1M faces down to a size the browser can show) | 15–20 min |
+| Rig and animate the octopus tentacles, lobster legs and shell opening | 20–30 min |
+| Build the scene: tank, sand, light patterns on the floor, bubbles, schooling behaviour | 20–30 min |
+| Test and tweak | 10 min |
+
+While you decide, I can start on the tank, the lighting and the schooling code, which don't need the models.
+
+Do you want to send me a Sketchfab API token, or download the 6 files yourself?
+
+## User
+
+2
+
+**Tool Call: mkdir -p /Users/haraldbeker/Aquarium/models && ls /Users/haraldbeker/Downloads/*.glb /Users/haraldbeker/Downloads/*.zip 2>/dev/null | tail -5**
+Status: Completed
+
+Terminal:
+```
+/Users/haraldbeker/Downloads/export_17c11eab124f8e20e84faf2ee3b45a0e.zip
+/Users/haraldbeker/Downloads/export_79e6a4fe502dd3aa244f0091b292c17f.zip
+/Users/haraldbeker/Downloads/maobibel.zip
+/Users/haraldbeker/Downloads/paris_the_city_of_love (1).zip
+/Users/haraldbeker/Downloads/schnecke-zickzack-9deg-6.0w.glb
+```
+
+
+## Assistant
+
+18.12.2026, 19:31 Uhr
+
+I've created the folder `~/Aquarium/models/`. For each link: open it, log in, click **Download 3D Model**, choose **glTF Binary (.glb)** (or **glTF .zip** if th
+
+| # | Save as | Link | Licence |
+|---|---|---|---|
+| 1 | `octopus.glb` | https://sketchfab.com/3d-models/acf183a0a0214b58b86b6ad2eeb2eefb | CC0 |
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'markdown'
+/usr/local/bin/pandoc
+```
+
+
+**Tool Call: grep -c "^\*\*Tool Call" prompt.md; awk '/^\*\*Tool Call/{p=1;n=0} p{n++; if(n<=6) print NR": "substr($0,1,100); if(n==6){print "...";p=0}}' prompt.md | sed -n 1,400p | grep -vE "^\s*$" | awk -F': ' '{print $2}' | sort | uniq -c | sort -rn | head -25**
+Status: Completed
+
+Terminal:
+```
+79
+ 109
+  59 **Tool Call
+  42 Status
+  29 ```
+  21 Terminal:
+   8 `Image`
+   5 info={}
+   5 import json,glob
+   5 bpy.ops.wm.read_factory_settings(use_empty=True)
+   5 ## Assistant
+   4 {"success":true,"message":"Message queued for delivery to aab459633bb6c44e1 at its next tool round.
+   4 want=['3ab14e5ce84141cda62c3405d8086157','be14763ae7c04368b7de1dd09e42e6ba','515fa925b50a4c9e93ac7df
+   4 Session aab459633bb6c44e1
+   3 python3 -I - <<'EOF'
+   3 from PIL import Image, ImageDraw
+   3 for f in glob.glob('*.json'):
+   3 bpy.ops.import_scene.gltf(filepath=src)
+   3 File does not exist. Note
+   3 Diff
+   3     for m in json.load(open(f)).get('results',[])
+   2 src,out=sys.argv[sys.argv.index('--')+1:][:2]
+   2 seen=set()
+   2 import json,glob,subprocess
+   2 import bpy, sys, os, mathutils
+   2 import bpy, sys, math, mathutils
+```
+
+
+**Tool Call: grep -n "^\*\*Tool Call" prompt.md | sed -n '5,8p;20,24p;60,79p' | cut -c1-120; echo; sed -n 494,512p prompt.md | cut -c1-120**
+Status: Completed
+
+Terminal:
+```
+279:**Tool Call: mkdir -p /Users/haraldbeker/Aquarium/models && ls /Users/haraldbeker/Downloads/*.glb /Users/haraldbeker
+317:**Tool Call: ls -la /Users/haraldbeker/Aquarium/models; ls -lt /Users/haraldbeker/Downloads | head -12**
+352:**Tool Call: mkdir -p /Users/haraldbeker/Aquarium/tools && cat > /Users/haraldbeker/Aquarium/tools/inspect.py <<'EOF
+502:**Tool Call: cat > /Users/haraldbeker/Aquarium/tools/process.py <<'EOF'
+958:**Tool Call: blender -b --factory-startup --python-expr "
+1001:**Tool Call: cat > tools/preview2.py <<'EOF'
+1035:**Tool Call: Read /tmp/aqprev/gsheet.png**
+1040:**Tool Call: blender -b --factory-startup -P tools/preview2.py -- "$PWD/models/guppy_fish.glb" /tmp/aqprev/b 2>/dev
+1055:**Tool Call: Read /tmp/aqprev/bsheet.png**
+2072:**Tool Call: python3 - <<'EOF'
+2128:**Tool Call: SendMessage**
+2135:**Tool Call: Read README.md (1 - 14)**
+2154:**Tool Call: Read README.md (84 - 91)**
+2171:**Tool Call: python3 - <<'EOF'
+2210:**Tool Call: git diff --stat && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --use
+2222:**Tool Call: Read /tmp/aqshot/check.png**
+2227:**Tool Call: grep -c 'og:image' index.html && git add -A && git commit -q -m "Work in progress: more active octopus
+2270:**Tool Call: curl -s -o /dev/null -w "%{http_code}\n" http://localhost:8765/ && open http://localhost:8765/**
+2294:**Tool Call: git diff e22783f HEAD -- index.html | grep -iE "^[-+].*(octo|procedural|tentacle|arm)" | head -40**
+2346:**Tool Call: SendMessage**
+2365:**Tool Call: git status --short && grep -c 'og:image' index.html && grep -n "kriecht\|striscia" README.md**
+2378:**Tool Call: Read screenshots/f_octo.png**
+2387:**Tool Call: python3 - <<'EOF'
+2439:**Tool Call: grep -nE "vallis|Vallis|grass|blade|weed|Weed|sway" index.html | head -40**
+2463:**Tool Call: Read index.html (345 - 394)**
+2519:**Tool Call: Read index.html (600 - 624)**
+2550:**Tool Call: grep -nE "function sandH|const SWAY_V" -A8 index.html | head -30**
+2585:**Tool Call: Edit index.html**
+2601:**Tool Call: Edit index.html**
+
+## Assistant
+
+<thinking>
+All 8 files are usable but need work: the scans are far too heavy, the scales and orientations differ, and the guppy mod
+
+
+</thinking>
+
+**Tool Call: cat > /Users/haraldbeker/Aquarium/tools/process.py <<'EOF'
+import bpy, sys, os, mathutils
+a=sys.argv[sys.argv.index('--')+1:]
+src,dst,target=a[0],a[1],int(a[2]); texmax=int(a[3]) if len(a)>3 else 2048
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath=src)
+# drop tiny helper meshes (cube bases etc.)
+meshes=[o for o in bpy.data.objects if o.type=='MESH']
+big=max(len(o.data.polygons) for o in meshes)
+for o in meshes:
+    if len(o.data.polygons)<50 and big>1000: bpy.data.objects.remove(o)
+```
+
+
+## Assistant
+
+<thinking>
+Ich schreibe ein Konvertierungsskript, um den 84-Abschnitt-Chatverlauf mit 79 Tool-Aufrufen in aufklappbare Gesprächsrunden umzuwandeln.
+
+
+</thinking>
+
+**Tool Call: Write tools/chat2html.py**
+Status: Completed
+
+Diff: /Users/haraldbeker/Aquarium/tools/chat2html.py
+```
+#!/usr/bin/env python3
+"""Convert an exported chat transcript (prompt.md) into a compact, collapsible HTML page.
+
+Usage: python3 tools/chat2html.py prompt.md [prompt.html]
+Needs pandoc for the Markdown -> HTML conversion of each block.
+"""
+import html, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+src = Path(sys.argv[1])
+dst = Path(sys.argv[2]) if len(sys.argv) > 2 else src.with_suffix('.html')
+lines = src.read_text(encoding='utf-8').split('\n')
+
+HEADER = re.compile(r'^## (User|Assistant|Message from .*)\s*$')
+
+# ---------------------------------------------------------------- split into turns (ignore headers inside code fences)
+turns, cur, fence = [], None, False
+for ln in lines:
+    if ln.lstrip().startswith('```'):
+        fence = not fence
+    m = HEADER.match(ln) if not fence else None
+    if m:
+        cur = {'role': m.group(1), 'lines': []}
+        turns.append(cur)
+    elif cur is not None:
+        cur['lines'].append(ln)
+
+# ---------------------------------------------------------------- split each turn into text / thinking / tool segments
+def segments(body):
+    segs, buf, i = [], [], 0
+    def flush():
+        if any(l.strip() for l in buf):
+            segs.append(('text', '\n'.join(buf)))
+        buf.clear()
+    while i < len(body):
+        ln = body[i]
+        if ln.strip() == '<thinking>':
+            flush(); j = i + 1; t = []
+            while j < len(body) and body[j].strip() != '</thinking>':
+                t.append(body[j]); j += 1
+            segs.append(('thinking', '\n'.join(t))); i = j + 1; continue
+        if ln.startswith('**Tool Call:'):
+            flush()
+            # header may span several lines, it ends with "**"
+            head = [ln[len('**Tool Call:'):].strip()]
+            j = i
+            while not head[-1].endswith('**') and j + 1 < len(body):
+                j += 1; head.append(body[j])
+            head[-1] = head[-1][:-2] if head[-1].endswith('**') else head[-1]
+            # body runs until the next tool call or thinking block
+            k = j + 1; out = []; f = False
+            while k < len(body):
+                b = body[k]
+                if b.lstrip().startswith('```'):
+                    f = not f
+                if not f and (b.startswith('**Tool Call:') or b.strip() == '<thinking>'):
+                    break
+                out.append(b); k += 1
+            status = ''
+            for n, o in enumerate(out):
+                if o.startswith('Status:'):
+                    status = o.split(':', 1)[1].strip(); out.pop(n); break
+            segs.append(('tool', '\n'.join(head).strip(), status, '\n'.join(out)))
+            i = k; continue
+        buf.append(ln); i += 1
+    flush()
+    return segs
+
+for t in turns:
+    t['segs'] = segments(t['lines'])
+
+# ---------------------------------------------------------------- markdown -> html via pandoc (parallel)
+jobs = {}
+for t in turns:
+    for s in t['segs']:
+        if s[0] in ('text', 'thinking'):
+            jobs[s[1]] = None
+        elif s[0] == 'tool' and s[3].strip():
+            jobs[s[3]] = None
+
+def pandoc(md):
+    r = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html', '--wrap=none'], input=md, capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else '<pre>' + html.escape(md) + '</pre>'
+
+with ThreadPoolExecutor(8) as ex:
+    for md, out in zip(list(jobs), ex.map(pandoc, list(jobs))):
+        jobs[md] = out
+
+# ---------------------------------------------------------------- render
+def plain(md, n=140):
+    s = re.sub(r'```.*?```', ' ', md, flags=re.S)
+    s = re.sub(r'[*_`#>|]', '', s)
+    s = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', s)
+    s = ' '.join(s.split())
+    s = re.sub(r'^\d\d\.\d\d\.\d{4}, \d\d:\d\d Uhr\s*', '', s)  # drop leading timestamp
+    return (s[:n] + '…') if len(s) > n else s
+
+def stamp(md):
+    m = re.search(r'\d\d\.\d\d\.\d{4}, (\d\d:\d\d) Uhr', md)
+    return m.group(1) if m else ''
+
+parts = []
+n_user = n_asst = n_tool = 0
+for idx, t in enumerate(turns):
+    role = t['role']
+    kind = 'user' if role == 'User' else ('asst' if role == 'Assistant' else 'msg')
+    texts = [s[1] for s in t['segs'] if s[0] == 'text']
+    tools = [s for s in t['segs'] if s[0] == 'tool']
+    if not texts and not tools and not any(s[0] == 'thinking' for s in t['segs']):
+        continue
+    n_tool += len(tools)
+    first = texts[0] if texts else ''
+    if kind == 'user':
+        n_user += 1; label = 'Du'
+    elif kind == 'asst':
+        n_asst += 1; label = 'Claude'
+    else:
+        label = 'Nachricht'
+    preview = plain(first) or (f'{len(tools)} Tool-Aufruf' + ('e' if len(tools) != 1 else '') if tools else '…')
+    meta = []
+    if stamp(first): meta.append(stamp(first))
+    if tools: meta.append(f'🔧 {len(tools)}')
+    body = []
+    for s in t['segs']:
+        if s[0] == 'text':
+            body.append(f'<div class="md">{jobs[s[1]]}</div>')
+        elif s[0] == 'thinking':
+            body.append(f'<details class="think"><summary>💭 Gedanken</summary><div class="md">{jobs[s[1]]}</div></details>')
+        else:
+            _, head, status, out = s
+            first_line = head.split('\n')[0]
+            short = html.escape(first_line[:120] + ('…' if len(first_line) > 120 or '\n' in head else ''))
+            st = status.lower()
+            badge = f'<span class="st {"ok" if st == "completed" else "err" if st == "failed" else ""}">{html.escape(status)}</span>' if status else ''
+            full = f'<pre class="cmd">{html.escape(head)}</pre>' if ('\n' in head or len(first_line) > 120) else ''
+            res = f'<div class="md out">{jobs[out]}</div>' if out.strip() else ''
+            body.append(f'<details class="tool"><summary><code>{short}</code>{badge}</summary>{full}{res}</details>')
+    text_all = html.escape(' '.join(plain(x, 100000) for x in texts).lower(), quote=True)
+    parts.append(
+        f'<details class="turn {kind}" data-text="{text_all}"{" open" if kind == "user" and not tools else ""}>'
+        f'<summary><span class="who">{label}</span><span class="pv">{html.escape(preview)}</span>'
+        f'<span class="meta">{" · ".join(meta)}</span></summary>'
+        f'<div class="body">{"".join(body)}</div></details>')
+
+title = html.escape(src.stem)
+page = f'''<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<style>
+:root{{--bg:#fff;--fg:#1d1f23;--mut:#6b7280;--line:#e5e7eb;--user:#eef4ff;--asst:#fff;--msg:#fff8e6;--code:#f5f6f8;--acc:#2563eb}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#16181c;--fg:#e6e7ea;--mut:#9aa0aa;--line:#2b2f36;--user:#1c2840;--asst:#16181c;--msg:#2b2618;--code:#1f2227;--acc:#7aa2ff}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}}
+header{{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}}
+header h1{{font-size:15px;margin:0 8px 0 0}}
+header .stats{{color:var(--mut);font-size:12px;margin-right:auto}}
+button,input{{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--code);color:var(--fg);border-radius:4px;padding:3px 8px}}
+button{{cursor:pointer}} input{{width:180px}}
+main{{max-width:1000px;margin:0 auto;padding:8px 14px 40px}}
+details.turn{{border:1px solid var(--line);border-radius:4px;margin:4px 0;background:var(--asst)}}
+details.turn.user{{background:var(--user)}} details.turn.msg{{background:var(--msg)}}
+details.turn>summary{{display:flex;gap:8px;align-items:baseline;padding:4px 10px;cursor:pointer;list-style:none;white-space:nowrap;overflow:hidden}}
+details>summary::-webkit-details-marker{{display:none}}
+details.turn>summary::before{{content:"▸";color:var(--mut);font-size:11px}}
+details.turn[open]>summary::before{{content:"▾"}}
+.who{{font-weight:600;min-width:62px}} .user .who{{color:var(--acc)}}
+.pv{{overflow:hidden;text-overflow:ellipsis;flex:1;color:var(--fg)}}
+details.turn[open]>summary .pv{{color:var(--mut)}}
+.meta{{color:var(--mut);font-size:12px}}
+.body{{padding:2px 12px 8px 30px;border-top:1px solid var(--line)}}
+.md>:first-child{{margin-top:6px}} .md>:last-child{{margin-bottom:4px}}
+.md p,.md ul,.md ol{{margin:5px 0}} .md h1,.md h2,.md h3,.md h4{{font-size:14px;margin:8px 0 4px}}
+.md table{{border-collapse:collapse;margin:6px 0;font-size:13px}} .md th,.md td{{border:1px solid var(--line);padding:2px 6px;vertical-align:top}}
+.md a{{color:var(--acc)}}
+code{{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:0 3px;border-radius:3px}}
+pre{{background:var(--code);padding:6px 8px;border-radius:4px;overflow:auto;max-height:340px;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}}
+pre code{{background:none;padding:0}}
+details.tool,details.think{{margin:3px 0;border-left:2px solid var(--line);padding-left:8px}}
+details.tool>summary,details.think>summary{{cursor:pointer;color:var(--mut);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+details.tool>summary::before,details.think>summary::before{{content:"▸ ";}} details.tool[open]>summary::before,details.think[open]>summary::before{{content:"▾ "}}
+.st{{margin-left:6px;font-size:11px;padding:0 5px;border-radius:3px;background:var(--code)}} .st.ok{{color:#16a34a}} .st.err{{color:#dc2626}}
+.out{{font-size:13px}}
+.hide{{display:none}}
+</style></head><body>
+<header><h1>{title}</h1><span class="stats">{n_user} Anfragen · {n_asst} Antworten · {n_tool} Tool-Aufrufe</span>
+<input id="q" type="search" placeholder="Suchen…">
+<button id="userOnly">Nur meine Anfragen</button>
+<button id="openAll">Alle auf</button><button id="closeAll">Alle zu</button><button id="tools">Tools auf</button></header>
+<main>{"".join(parts)}</main>
+<script>
+const T=[...document.querySelectorAll('details.turn')];
+openAll.onclick=()=>T.forEach(d=>d.open=true);
+closeAll.onclick=()=>document.querySelectorAll('details').forEach(d=>d.open=false);
+let toolsOpen=false;
+tools.onclick=()=>{{toolsOpen=!toolsOpen;tools.textContent=toolsOpen?'Tools zu':'Tools auf';document.querySelectorAll('details.tool,details.think').forEach(d=>d.open=toolsOpen);if(toolsOpen)T.forEach(d=>{{if(d.querySelector('details.tool'))d.open=true}})}};
+let uo=false;
+function filt(){{const q=document.getElementById('q').value.trim().toLowerCase();T.forEach(d=>{{const hit=!q||d.dataset.text.includes(q)||d.textContent.toLowerCase().includes(q);d.classList.toggle('hide',!hit||(uo&&!d.classList.contains('user')))}})}}
+q.oninput=filt; userOnly.onclick=()=>{{uo=!uo;userOnly.textContent=uo?'Alles zeigen':'Nur meine Anfragen';filt()}};
+</script></body></html>'''
+dst.write_text(page, encoding='utf-8')
+print(f'{dst}  turns={len(parts)} user={n_user} assistant={n_asst} tools={n_tool}  {dst.stat().st_size//1024} KB')
+
+```
+
+
+**Tool Call: python3 tools/chat2html.py prompt.md prompt.html**
+Status: Completed
+
+Terminal:
+```
+prompt.html  turns=62 user=26 assistant=35 tools=79  211 KB
+
+
+
+
+
+```
+
+
+## Assistant
+
+Die Konvertierung ist fertig: 79 Tool-Aufrufe, alle erfasst. Jetzt prüfe ich die Darstellung:
+
+**Tool Call: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --screenshot=/tmp/aqshot/ph.png --window-size=1100,900 "file://$PWD/prompt.html" >/dev/null 2>&1; echo ok**
+Status: Completed
+
+Terminal:
+```
+ok
+
+
+
+
+
+```
+
+
+**Tool Call: Read /tmp/aqshot/ph.png**
+Status: Completed
+
+`Image`
+
+## Assistant
+
+Zwei Dinge mache ich noch kompakter: Kurze Anfragen sollen nicht doppelt angezeigt werden, und in der Vorschau sollen keine Tabellenstriche stehen.
+
+**Tool Call: python3 - <<'EOF'
+p='tools/chat2html.py'; s=open(p).read()
+s=s.replace("""    s = re.sub(r'[*_`#>|]', '', s)""","""    s = re.sub(r'\\|?\\s*:?-{3,}:?\\s*', ' ', s)  # table separator rows
+    s = re.sub(r'[*_`#>|]', '', s)""")
+s=s.replace("""{" open" if kind == "user" and not tools else ""}""","")
+s=s.replace(""".pv{{overflow:hidden;text-overflow:ellipsis;flex:1;color:var(--fg)}}""",""".pv{{overflow:hidden;text-overflow:ellipsis;flex:1;color:var(--fg)}}
+.user>summary{{white-space:normal}} .user>summary .pv{{font-weight:500}}""")
+open(p,'w').write(s)
+EOF
+python3 tools/chat2html.py prompt.md prompt.html && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --screenshot=/tmp/aqshot/ph.png --window-size=1100,700 "file://$PWD/prompt.html" >/dev/null 2>&1**
+Status: Completed
+
+Terminal:
+```
+prompt.html  turns=62 user=26 assistant=35 tools=79  211 KB
+
+
+
+
+
+```
+
+
+**Tool Call: Read /tmp/aqshot/ph.png**
+Status: Completed
+
+`Image`
+
+**Tool Call: open /Users/haraldbeker/Aquarium/prompt.html; date "+%d.%m.%Y, %H:%M Uhr"**
+Status: Completed
+
+Terminal:
+```
+18.12.2026, 20:42 Uhr
+
+
+
+
+
+```
+
+
+## Assistant
+
+18.12.2026, 20:42 Uhr
+
+Die HTML-Datei **`prompt.html`** ist fertig und im Browser geöffnet (211 KB, eine einzige Datei ohne externe Abhängigkeiten).
+
+**Kompakt:** Jede Gesprächsrunde ist eine Zeile. Deine Anfragen sind blau hinterlegt und ganz zu lesen. Die Antworten zeigen nur den Anfang, die Uhrzeit und 🔧 mit der Zahl der Tool-Aufrufe.
+
+**Aufklappbar** in drei Ebenen:
+- Ein Klick auf eine Zeile öffnet die ganze Runde, mit Tabellen, Links und Code.
+- Darin ist jeder **Tool-Aufruf** (79 insgesamt) eingeklappt: Man sieht den Befehl und den Status (Completed in Grün, Failed in Rot). Ein Klick zeigt die Ausgabe.
+- Die **Gedanken** sind ebenfalls eingeklappt (💭).
+
+**Leiste oben:**
+- **Suchen** filtert die Runden während des Tippens.
+- **Nur meine Anfragen** blendet alles andere aus und zeigt die 26 Anfragen.
+- **Alle auf / Alle zu / Tools auf** klappt alles auf einmal auf oder zu.
+- Ein dunkles Farbschema wird automatisch verwendet, wenn macOS darauf eingestellt ist.
+
+Das Skript liegt unter `tools/chat2html.py`. Für eine neue Version: `python3 tools/chat2html.py prompt.md`. Es braucht `pandoc`, das schon installiert ist.
+
+Hinweis: `prompt.md` und `prompt.html` habe ich **nicht** committet. Sie enthalten den ganzen Chat mit lokalen Pfaden, und das Repo ist öffentlich.
+
+Offen ist außerdem noch der Fix für die **Wasserpflanzen, die aus dem Aquarium ragen**. Die Code-Änderung steckt schon in `index.html`, aber den Test-Screenshot hast du abgebrochen, deshalb ist sie weder geprüft noch gepusht. Soll ich sie jetzt testen und pushen?
+
+## User
+
+mach weiter
+
+**Tool Call: git status --short && grep -c "keep blades (incl. sway)" index.html && for v in front side; do "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --screenshot=/tmp/aqshot/p_$v.png --window-size=1200,630 --virtual-time-budget=20000 "http://localhost:8765/?cam=$v" >/dev/null 2>&1; done; python3 -c "
+from PIL import Image
+W=Image.new('RGB',(1200,1260))
+for i,v in enumerate(['front','side']): W.paste(Image.open(f'/tmp/aqshot/p_{v}.png').convert('RGB'),(0,i*630))
+W.save('/tmp/aqshot/plants.png')"**
+Status: Completed
+
+Terminal:
+```
+ M index.html
+?? prompt.html
+?? prompt.md
+?? tools/chat2html.py
+1
+
+```
+
+
+**Tool Call: Read /tmp/aqshot/plants.png**
+Status: Completed
+
+`Image`
+
+## Assistant
+
+Die Pflanzen bleiben jetzt unter der Wasseroberfläche und hinter dem Glas, von vorne und von der Seite. Ich committe und pushe:
+
+**Tool Call: printf 'prompt.md\nprompt.html\n' >> .gitignore && git add index.html .gitignore tools/chat2html.py && git commit -q -m "Keep plants inside the tank and below the water surface
+
+- Vallisneria height capped to water level minus 4 cm, blades kept away
+  from the glass (incl. tilt and sway margin)
+- seaweed models placed with footprint + sway margin, height capped
+- add tools/chat2html.py (chat transcript -> collapsible HTML)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" && git push -q && git log --oneline -1 && git status --short**
+Status: Completed
+
+Terminal:
+```
+05b489a Keep plants inside the tank and below the water surface
+
+
+
+
+
+```
+
+
+## Assistant
+
+18.12.2026, 20:45 Uhr
+
+Die Wasserpflanzen ragen nicht mehr aus dem Aquarium. Das habe ich mit Screenshots von vorne und von der Seite geprüft. Der Fix ist gepusht (`05b489a`).
+
+- **Vallisnerien:** Sie enden jetzt mindestens 4 cm unter der Wasseroberfläche. Dabei wird die Sandhöhe mitgerechnet, die hinten am höchsten ist. Außerdem halten sie Abstand zum Glas, sodass auch Schräglage und Wiegen sie nicht hinausschieben.
+- **Seegras-Modelle:** Sie stehen jetzt so weit von Rück- und Seitenscheibe entfernt, dass Breite und Wiegen Platz haben, und ihre Höhe ist ebenfalls begrenzt.
+
+Mitcommittet habe ich auch `tools/chat2html.py`. `prompt.md` und `prompt.html` stehen jetzt in `.gitignore`, damit der Chat-Verlauf nicht aus Versehen ins öffentliche Repo kommt.
+
+Zum Ansehen: http://localhost:8765/ neu laden (Cmd+R). Online unter https://helmutqualtinger.github.io/aquarium-3d/ in 1–2 Minuten.
+
+You've hit your 5-hour limit · resets 11:50pm (Europe/Zurich) · out of usage credits
+
+## User
+
+add a car sitting next to the aquarium followng the guppy swarm with its gaze
+
+**Tool Call: cd /tmp/aq_search && UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/120 Safari/537.36"; for q in "cat sitting" "cat rigged" "realistic cat" "cat animated" "sitting cat"; do curl -s -H "User-Agent: $UA" "https://api.sketchfab.com/v3/search?type=models&downloadable=true&sort_by=-likeCount&count=24&q=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$q")" -o "cat_$(echo $q|tr ' ' _).json"; done
+python3 -I - <<'EOF'
+import json,glob
+seen=set()
+for f in sorted(glob.glob('cat_*.json')):
+    for m in json.load(open(f)).get('results',[]):
+        n=m['name'].lower()
+        if m['uid'] in seen or 'cat' not in n.split() and not n.startswith('cat') and 'kitten' not in n: continue
+        seen.add(m['uid'])
+        print(f"{m['uid']} | {m['name'][:42]:42} | {m['license']['label'][:16]:16} | f {m.get('faceCount')} | anim {m.get('animationCount')} | ♥{m.get('likeCount')} | {m['user']['displayName'][:20]}")
+EOF**
+Status: Completed
+
+Terminal:
+```
+aec25699660043a29595f9572149d1e8 | An Animated Cat                            | CC Attribution   | f 7372 | anim 1 | ♥1995 | Evil_Katz
+d9a2d94179384803af7456d633283496 | Chonky Cat Trio                            | CC Attribution   | f 16326 | anim 0 | ♥1050 | Kanna-Nakajima
+eccebebd5a60484eaa49036f8a4b6ed7 | cat Rigged                                 | CC Attribution   | f 794 | anim 3 | ♥422 | Vr-cvantorium
+41393ae70a6a45619a0754bc1dd53d9a | Cat girl - Rigged                          | CC Attribution   | f 122605 | anim 0 | ♥353 | EnotoButerbrodo
+f38f91b5fa7b43968b8c45d5160b0268 | Cats - Rigged and Posed                    | CC Attribution   | f 28328 | anim 0 | ♥336 | Bunny-HungTD
+254bd1caa4d54300a625120913cf4cd7 | CAT CARTOON CUTE BY Oscar Creativo         | CC Attribution   | f 32302 | anim 1 | ♥320 | OSCAR CREATIVO
+c3ebdd8cadf549cda8fd01685bf76ed0 | Cat Girl - Anime Character Model           | CC Attribution   | f 44520 | anim 0 | ♥315 | VR Avatars
+1d15dd99c82348cc8fe67ec1dad690f2 | [空想造物/KONGZOO]Maid Cat {Seacret}           | CC Attribution   | f 28808 | anim 0 | ♥255 | User 37564
+c36df576c9ae4ed28e89069b1a2f427a | Lowpoly Cat Rig + Run Animation            | CC Attribution   | f 794 | anim 1 | ♥228 | Daily Lowpoly
+148ebfcf617c4e43a3be1229f1fa4caa | Cat Woman                                  | CC Attribution   | f 235307 | anim 0 | ♥218 | patromes
+62416ff46cef45599c51dc9bc0b83b43 | Black Cat PSX                              | CC Attribution   | f 466 | anim 4 | ♥217 | Bonvikt
+0cb275d5b70842faadaabe5e8232a73f | Cartoon bengal cat                         | CC Attribution   | f 13846 | anim 0 | ♥215 | Hope Pepper
+831db361b1924fd49f704a6d74a29303 | Catwife                                    | CC Attribution   | f 176027 | anim 0 | ♥208 | DimitriyArts
+fe75e55bc224400690295bfedd53cb7e | Blue Smurf Cat                             | CC Attribution   | f 49274 | anim 1 | ♥206 | Kaif.3D
+ae07a741be6944e8ba5e2657069d3aaf | Sleeping Cat On The Bed 1 - 3D scan        | CC Attribution   | f 31139 | anim 0 | ♥1270 | Alben Tan
+
+Shell cwd was reset to /Users/haraldbeker/Aquarium
+```
+
+
+**Tool Call: cd /tmp/aq_search && UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/120 Safari/537.36"; for q in "tabby cat" "domestic cat" "kitten" "cat scan" "british shorthair" "cat fur"; do curl -s -H "User-Agent: $UA" "https://api.sketchfab.com/v3/search?type=models&downloadable=true&sort_by=-likeCount&count=24&q=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "$q")" -o "cat2_$(echo $q|tr ' ' _).json"; done
+python3 -I - <<'EOF'
+import json,glob,re
+seen=set()
+for f in sorted(glob.glob('cat*.json')):
+    for m in json.load(open(f)).get('results',[]):
+        n=m['name'].lower()
+        if m['uid'] in seen or not re.search(r'cat|kitt|tabby|shorthair',n) or re.search(r'girl|woman|wife|maid|catapult|smurf|cartoon|chonky|psx|lowpoly|low poly',n): continue
+        seen.add(m['uid'])
+        print(f"{m['uid']} | {m['name'][:42]:42} | {m['license']['label'][:16]:16} | f {m.get('faceCount')} | anim {m.get('animationCount')} | ♥{m.get('likeCount')}")
+EOF**
+Status: Completed
+
+Terminal:
+```
+ee5dcbdd0c2b4c33adf83d4c6708e6ae | Sitting cat(British Shorthair Blue Cat)    | CC Attribution-N | f 74586 | anim 0 | ♥89
+5e6a819cb77f4c1e81ce66351eea16d4 | british shorthair cat                      | CC Attribution   | f 132 | anim 2 | ♥7
+fdd622e0942e432484e1bd7fb2381fbe | Catbritishorthair                          | Free Standard    | f 52480 | anim 0 | ♥6
+6bb01e10602241dd98bcd25143be14cf | Cat (British Shorthair Blue and White)     | CC Attribution   | f 75544 | anim 0 | ♥2
+e45605cdf8b64ef795643300416641c0 | Silver British Shorthair Cat （银渐层猫）        | CC Attribution   | f 62221 | anim 0 | ♥1
+add09521fddf483fad1dc8f5a9de5dc4 | PixelCats - Black British Shorthair        | CC Attribution   | f 2980 | anim 0 | ♥1
+e69cd64f6e264b85ad75d6265f0c5997 | British Shorthair Cat                      | CC Attribution   | f 989978 | anim 0 | ♥0
+537cd927194e425bb17e328502240f08 | British Shorthair Cat                      | CC Attribution-N | f 171296 | anim 0 | ♥0
+0ab14bf98e754f8d90fe1bf1c84ca66c | 3d modelling my cat: Fripouille            | CC Attribution   | f 8376 | anim 0 | ♥922
+9149100e917c4241a177a8c97ca2740f | Imagine cat                                | CC Attribution   | f 168626 | anim 0 | ♥183
+7a078f6d97c748e3b19a042d71e2f012 | Cat named Maggie                           | CC Attribution   | f 326912 | anim 1 | ♥177
+78057c7ab9eb46308c602dd150acc54f | Cat Ears - Clothing                        | CC Attribution   | f 532 | anim 0 | ♥137
+834655d7a4024b45a7ad6f2230f3e029 | CatNap  v16 Rigged                         | CC Attribution   | f 144156 | anim 0 | ♥130
+ed93423b1a0f49069897309f26b2a769 | Black Cat Classical Costume [ANIMATED]     | CC Attribution   | f 57176 | anim 1 | ♥130
+c1465490a7c74d48b599e1d68ff990ef | Curious Cat 3d model free                  | CC Attribution   | f 214512 | anim 0 | ♥105
+6a0ae090123248b6b1010aa672a966a0 | 1CAT                                       | CC Attribution   | f 25576 | anim 0 | ♥87
+6903ae10e89a484aada8830b3215d2c2 | Realistic Cheetah - Spotted Big Cat        | CC Attribution   | f 1956122 | anim 0 | ♥71
+aa3c497c82e042e8a951081ee0fc137d | Tiger animal pets cat                      | CC Attribution   | f 626796 | anim 0 | ♥46
+d7e48e40042a41cf8712dab7ba996f7c | Cat Paws                                   | CC Attribution   | f 603682 | anim 0 | ♥46
+06adf6ad5dd14bea8befd8593366727e | CC0 - Cat Tree                             | CC Attribution   | f 1184 | anim 0 | ♥42
+3d7db19485b546dcabe79ab8b29dc276 | Stray Cat With Backpack                    | CC Attribution   | f 52234 | anim 0 | ♥37
+eb105960e4e84e8f9a984a3ad2e50a67 | Catzilla - KaijuChallengeHP                | CC Attribution-N | f 779666 | anim 0 | ♥31
+d507f0f0de4f4461bb67fe17fa8b6df4 | Stray Cat                                  | CC Attribution   | f 42842 | anim 0 | ♥30
+a4e89f00065f491c94ec8bb51606c12f | Cat Tree Ready for your game               | CC Attribution   | f 14256 | anim 0 | ♥29
+68204e0ef15b4ff88e71032495da8ddb | Stylized Cat Sculpt                        | CC Attribution   | f 8524 | anim 0 | ♥29
+ae07a741be6944e8ba5e2657069d3aaf | Sleeping Cat On The Bed 1 - 3D scan        | CC Attribution   | f 31139 | anim 0 | ♥1270
+2c2baa9563db4f20ba23f869ec3288dc | Sleepy Comfy Cat                           | CC Attribution   | f 116316 | anim 0 | ♥541
+45ecc88d44194525aae4a1bb112f6d77 | Chinese Cat ( that is actually Japanese )  | CC Attribution   | f 567367 | anim 0 | ♥380
+802b21f7badb4c0998b8750be49661a8 | Saber-Toothed Cat (NHMW-GEO-1910/0102/0001 | CC Attribution-N | f 199870 | anim 0 | ♥353
+d9c2ee02107a456eac00356bb43ea4bd | Sleeping Cat On The Table - 3D Scan        | CC Attribution   | f 28168 | anim 0 | ♥341
+188c5a603ca64993b89bdc57ae0e047d | My other cat                               | CC Attribution   | f 259733 | anim 0 | ♥285
+69db9de4d5c446a895cec3c2a048f7a8 | Cat                                        | CC Attribution   | f 16743 | anim 0 | ♥272
+3bb6e09e48384b849a04b60a1fc504ae | Cat's head from the Cutty Sark             | CC0 Public Domai | f 139040 | anim 0 | ♥199
+e03738a3bc2d4416913ec45ef117c937 | Wooden cat statue                          | CC Attribution   | f 29994 | anim 0 | ♥126
+72e99ed620104dc180cc376b8dad0e84 | Hoplophoneus skull - miniature sabertooth  | CC Attribution   | f 1119640 | anim 0 | ♥123
+2996f59c517245aa91cf513a5624935e | Cat (Take 2)                               | CC Attribution   | f 1000000 | anim 0 | ♥120
+5737f1c39e184a2da1c581b9fab7ec46 | Saber-Toothed Tiger Cat - Ice Age Smilodon | CC Attribution   | f 466745 | anim 0 | ♥117
+d4da531d758c4ba2843e90a24b657535 | Cats (Gaju, Annie, Nana)                   | CC Attribution   | f 167588 | anim 0 | ♥115
+04ae93d572904be8b7d53a6ccb71c433 | THE CAT'S BODY                             | CC Attribution   | f 3954 | anim 0 | ♥408
+6d82596b5db94f7b9093814a4a88caa9 | Bengal Cat                                 | CC Attribution   | f 98498 | anim 0 | ♥137
+c4c13678b0ae43b9871fd5e837f70cbc | Bobcat Skull                               | CC Attribution   | f 445876 | anim 0 | ♥80
+7c99ca836d834c39872ecf5e9b5e2087 | Domestic Cat (Felis catus)                 | CC Attribution   | f 1085008 | anim 0 | ♥70
+f0acb9b1aee5476cbe5a32d6de20485f | Domestic Cat                               | CC Attribution   | f 599676 | anim 0 | ♥58
+1254ff5a110a45299b39a9469f565ea3 | Domestic Cat skull                         | CC Attribution   | f 831946 | anim 0 | ♥56
+2e474c8853174d17994504c19902bf01 | Autumn Kitten                              | CC Attribution   | f 24056 | anim 0 | ♥618
+451b471a2bfa4108839e2d4f167a67c8 | Cat egypt                                  | CC Attribution   | f 89760 | anim 0 | ♥193
+3ccdeded08134525acfa5b59a734a6d3 | Cat House                                  | CC Attribution   | f 4738 | anim 0 | ♥190
+e7002c4c2a6b4ffd8201d71fc90d4843 | Froggie Kitty                              | CC Attribution   | f 414786 | anim 0 | ♥155
+8a7876b624554441b89926cfa380f36e | Cute Chibi Cat                             | CC Attribution   | f 1565008 | anim 0 | ♥150
+e411fbcf7a5f48daa2943e6904ab48a9 | A Kitten in a boot                         | CC Attribution   | f 201507 | anim 11 | ♥147
+db3fa57776f84b769bd792eae1d7463b | Kittens Dream Set                          | CC Attribution   | f 45560 | anim 0 | ♥134
+7dad5bbebeb341cb9d9aa4c4ec299cdc | Kitten milk tea                            | CC Attribution   | f 75212 | anim 1 | ♥131
+ebdf9e93ab8a4ab69f5c7e3a488c97d7 | Box Cat                                    | CC Attribution   | f 448 | anim 0 | ♥128
+d9593b6700dd4cdb8c4cca19cd9cb71a | Kitty Cream                                | CC Attribution   | f 35660 | anim 0 | ♥119
+ca32931a0f7a4b4790610daf24a3cddd | Wizard Cat                                 | CC Attribution   | f 10849 | anim 0 | ♥103
+92eeb1b3816d4333874f6aaaef1bc422 | Cat Sculpt                                 | CC Attribution   | f 61880 | anim 0 | ♥82
+dafacfa056874677bf5f7add54c32623 | DAY 19 | KITTEN CAT                        | CC Attribution   | f 101912 | anim 0 | ♥81
+0683d74bfe6b443d855c880c963c748b | Kitten Plush                               | CC Attribution   | f 25080 | anim 0 | ♥80
+b17a3c5b02ec46669fbf4eb1c6eb6a38 | Bunny Baby Kitten                          | CC Attribution   | f 141040 | anim 1 | ♥73
+2e3030b71a6d4b219fdc7304f8e58013 | Stripe the Cat Rigged and Animated         | CC Attribution   | f 1960 | anim 1 | ♥49
+e814a5ecf100442ea8c2518abe734bc5 | Cute Tabby Kitten - Tripo Studio vs SupaVo | CC Attribution   | f 945000 | anim 0 | ♥34
+3614143ba72a45f8974732d2b40f3c9a | Floating Tabby Plush - Meshy 3D vs SupaVox | CC Attribution   | f 992918 | anim 0 | ♥32
+ad872dba8a4c472d80bcd6f70710eb93 | Pallas Cat                                 | CC Attribution   | f 1650 | anim 0 | ♥32
+36bc3223d8ab49b39bc1f105f9b4dbb3 | Orange Tabby Cat                           | CC Attribution   | f 4126 | anim 0 | ♥15
+f5078730d86040c482cbd7811a94843c | Cat tabby with hat                         | CC Attribution   | f 9996 | anim 0 | ♥15
+95ba44b5acea4a3c8e8da6a6cd41e5b0 | Fuzzy Tabby Cat Stuffed Toy                | CC Attribution   | f 999952 | anim 0 | ♥11
+3eee5c96f9134d439f0dd850804f8684 | Paws Polite Cat                            | Free Standard    | f 9998 | anim 0 | ♥10
+cd60c46acfb1475195bfca1f935c7021 | Caterpillar                                | CC Attribution   | f 488426 | anim 0 | ♥9
+00d53dd03ef941b6a9ad5703add0c687 | ginger Cat                                 | CC Attribution   | f 70576 | anim 0 | ♥9
+4a6745cc0c094cb281ca8d53ffb47670 | Minecraft tabby cat                        | CC Attribution   | f 132 | anim 0 | ♥8
+a71b283d016049bcaa372bbb7886436a | Orange Tabby Cat: Textured Pet             | CC Attribution   | f 30000 | anim 0 | ♥7
+bebd4f5fd78c44a2b2c0479340d52727 | Graceful Tabby                             | Free Standard    | f 1331244 | anim 0 | ♥7
+e3b916bcad1c457ab2278efd3cb1ee49 | Baby Tabby Plumdrop - Perfect World - High | CC Attribution   | f 3360 | anim 0 | ♥7
+bd3e86ee9da4404a9a56c83fc6ac50f3 | Sleepy orange cat                          | CC Attribution   | f 160000 | anim 0 | ♥7
+71f31d6b49264f5f8eecd02710668b58 | Tabby Cat Boykisser                        | CC Attribution   | f 21626 | anim 0 | ♥6
+2bba2a45cba444c8af9c2cf6118f103f | bigboi the stray cat rests off all that pa | CC Attribution-N | f 80564 | anim 0 | ♥6
+2c538e9d21ef4c3ca04ed6077fb9c3cc | Tabby Cat - Crossy Road                    | CC Attribution   | f 660 | anim 0 | ♥6
+aec25699660043a29595f9572149d1e8 | An Animated Cat                            | CC Attribution   | f 7372 | anim 1 | ♥1995
+eccebebd5a60484eaa49036f8a4b6ed7 | cat Rigged                                 | CC Attribution   | f 794 | anim 3 | ♥422
+f38f91b5fa7b43968b8c45d5160b0268 | Cats - Rigged and Posed                    | CC Attribution   | f 28328 | anim 0 | ♥336
+
+Shell cwd was reset to /Users/haraldbeker/Aquarium
+```
+
+
+**Tool Call: cd /tmp/aq_search && python3 -I - <<'EOF'
+import json,glob,subprocess
+from PIL import Image, ImageDraw
+want=['6bb01e10602241dd98bcd25143be14cf','0ab14bf98e754f8d90fe1bf1c84ca66c','7a078f6d97c748e3b19a042d71e2f012','188c5a603ca64993b89bdc57ae0e047d','69db9de4d5c446a895cec3c2a048f7a8','7c99ca836d834c39872ecf5e9b5e2087','f0acb9b1aee5476cbe5a32d6de20485f','6d82596b5db94f7b9093814a4a88caa9','c1465490a7c74d48b599e1d68ff990ef','2996f59c517245aa91cf513a5624935e','e45605cdf8b64ef795643300416641c0','aec25699660043a29595f9572149d1e8']
+info={}
+for f in glob.glob('cat*.json'):
+    for m in json.load(open(f)).get('results',[]): info[m['uid']]=m
+W=Image.new('RGB',(4*320,3*200),'white'); d=ImageDraw.Draw(W)
+for i,u in enumerate(want):
+    ims=sorted(info[u]['thumbnails']['images'],key=lambda x:abs(x['width']-320))[0]
+    p=f'thumbs/{u}.jpg'; subprocess.run(['curl','-s','-A','Mozilla/5.0','-o',p,ims['url']])
+    x,y=(i%4)*320,(i//4)*200; W.paste(Image.open(p).convert('RGB').resize((320,180)),(x,y)); d.text((x+3,y+182),f"#{i+1}",fill='black')
+W.save('thumbs/cats.jpg')
+EOF**
+Status: Completed
+
+Terminal:
+```
+
+Shell cwd was reset to /Users/haraldbeker/Aquarium
+```
+
+
+**Tool Call: Read /tmp/aq_search/thumbs/cats.jpg**
+Status: Completed
+
+`Image`
+
+**Tool Call: cd /tmp/aq_search && python3 -I -c "
+import json,glob
+for f in glob.glob('cat*.json'):
+    for m in json.load(open(f)).get('results',[]):
+        if m['uid'] in ('6d82596b5db94f7b9093814a4a88caa9','7a078f6d97c748e3b19a042d71e2f012'): print(m['uid'],m['name'],'|',m['user']['displayName'],'|',m['license']['label'],'|',m['faceCount']); 
+" | sort -u**
+Status: Completed
+
+Terminal:
+```
+6d82596b5db94f7b9093814a4a88caa9 Bengal Cat | ItsKrish7 | CC Attribution | 98498
+7a078f6d97c748e3b19a042d71e2f012 Cat named Maggie | ChamberSu | CC Attribution | 326912
+
+Shell cwd was reset to /Users/haraldbeker/Aquarium
+```
+
+
+## Assistant
+
+20.12.2026, 20:04 Uhr
+
+Ich gehe davon aus, dass du eine **Katze** meinst, nicht ein Auto („car“). Zu „verfolgt den Guppy-Schwarm mit dem Blick“ passt eine Katze, die neben dem Aquarium sitzt.
+
+Das beste Modell dafür ist eine **sitzende Bengalkatze** (ItsKrish7, CC-BY, 98k Flächen), realistisch und schon in der richtigen Haltung. Bitte lade sie als **glTF Binary (.glb)** nach `~/Aquarium/models/`:
+
+**https://sketchfab.com/3d-models/6d82596b5db94f7b9093814a4a88caa9**
+
+Das Modell hat kein Skelett. So würde ich es einbauen:
+- Die Katze sitzt auf dem Unterschrank neben dem Becken.
+- **Kopf und Hals drehen sich mit einer weichen Verformung im Shader:** Die Punkte oberhalb des Halses drehen sich um einen Drehpunkt, der Übergang zum Körper ist fließend. Der Kopf folgt so in Echtzeit dem Mittelpunkt des Guppy-Schwarms, etwas verzögert, mit Grenzen für die Drehung nach links, rechts, oben und unten.
+- Dazu kommen kleine Lebenszeichen: Atmen, ab und zu ein Schwanzzucken und kurz zuckende Ohren, wenn ein Guppy nah an die Scheibe schwimmt.
+- Die Quellenangabe kommt in „Credits“ und ins README.
+
+Wenn du ein Modell mit eigener Animation willst: „Cat named Maggie“ (ChamberSu, CC-BY) hat eine. Sie ist aber nicht sitzend und deutlich schwerer (327k Flächen).
+
+Sag Bescheid, sobald die Datei da ist. Danach brauche ich etwa 20–30 Minuten.
+
+## User
+
+die datei ist im projekt ordner
+
+**Tool Call: ls -lt | head; ls -lt models | head -3; find . -maxdepth 2 -iname "*bengal*" -o -maxdepth 2 -iname "*cat*.glb" -o -maxdepth 2 -iname "*cat*.zip" | grep -v node_modules**
+Status: Completed
+
+Terminal:
+```
+total 38416
+-rw-r--r--@  1 haraldbeker  staff  16339492 Dec 20 20:23 bengal-cat.zip
+drwxr-xr-x@ 11 haraldbeker  staff       352 Dec 19 18:52 models
+drwxr-xr-x@ 35 haraldbeker  staff      1120 Dec 19 01:15 screenshots
+-rw-r--r--@  1 haraldbeker  staff     59171 Dec 19 00:32 index.html
+drwxr-xr-x@  9 haraldbeker  staff       288 Dec 19 00:09 tools
+drwxr-xr-x@ 16 haraldbeker  staff       512 Dec 18 21:13 assets
+-rw-r--r--@  1 haraldbeker  staff    217007 Dec 18 20:41 prompt.html
+-rw-r--r--@  1 haraldbeker  staff    140723 Dec 18 20:38 prompt.md
+-rw-r--r--@  1 haraldbeker  staff      6717 Dec 18 20:37 README.md
+total 380344
+-rw-r--r--@ 1 haraldbeker  staff  52045148 Dec 18 19:46 cc0___long_arm_octopus_octopus_minor (1).glb
+-rw-r--r--@ 1 haraldbeker  staff   5822328 Dec 18 19:36 guppy_fish.glb
+./bengal-cat.zip
+```
+
+
+**Tool Call: git status --short && git log --oneline -8 && ls assets models && unzip -l bengal-cat.zip**
+Status: Completed
+
+Terminal:
+```
+?? bengal-cat.zip
+ffbb32a Add prompt.md and prompt.html
+239ee48 Increase contrast, fix opaque scallop shell, support file:// loading
+ea90651 Add GoatCounter visitor counting
+05b489a Keep plants inside the tank and below the water surface
+0ae1d12 Restore scan octopus with faster swimming; fix female guppy textures, lobster, scallop
+ef049a2 Work in progress: more active octopus, scene tuning
+7bbfb79 Combine German and Italian documentation into README.md
+5e92658 Use Gemini-generated image as social media preview
+assets:
+guppy_female.glb
+guppy_female.glb.js
+guppy_male.glb
+guppy_male.glb.js
+lobster.glb
+lobster.glb.js
+octopus.glb
+octopus.glb.js
+seaweed.glb
+seaweed.glb.js
+seaweed2.glb
+seaweed2.glb.js
+shell.glb
+shell.glb.js
+
+models:
+am_lobster_spring_2019_st368_01x_esd_lev_2.glb
+cc0___long_arm_octopus_octopus_minor (1).glb
+cc0___long_arm_octopus_octopus_minor.glb
+claret_tall_seaweed.glb
+claret_wiggle_seaweed.glb
+guppy.glb
+guppy_fish.glb
+scallop_shell.glb
+zebrafish_high_oblong.glb
+Archive:  bengal-cat.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+ 11972300  01-09-2026 06:53   source/BengalCat.glb
+  4366920  01-09-2026 06:53   textures/gltf_embedded_0.jpeg
+---------                     -------
+ 16339220                     2 files
+```
+
+
+## Assistant
+
+<thinking>
+Die Seite lädt Modelle inzwischen auch über `file://` aus `.glb.js`-Dateien, und ich schaue mir das an, um die Katze genauso einzubinden.
+
+
+</thinking>
+
+**Tool Call: git show --stat 239ee48 | head -20; grep -n "glb.js\|__GLB\|loadGLB\|function load\b\|const load" index.html | head; ls tools; head -c 200 assets/shell.glb.js; echo**
+Status: Completed
+
+Terminal:
+```
+commit 239ee486d2907d744bcba44e34f2863f63f4f664
+Author: helmutqualtinger <qualcunodue@gmail.com>
+Date:   Fri Dec 18 21:15:30 2026 +0100
+
+    Increase contrast, fix opaque scallop shell, support file:// loading
+
+ assets/guppy_female.glb.js |   1 +
+ assets/guppy_male.glb.js   |   1 +
+ assets/lobster.glb.js      |   1 +
+ assets/octopus.glb.js      |   1 +
+ assets/seaweed.glb.js      |   1 +
+ assets/seaweed2.glb.js     |   1 +
+ assets/shell.glb           | Bin 6549392 -> 1435020 bytes
+ assets/shell.glb.js        |   1 +
+ index.html                 |  55 ++++++++++++++++++++++++++++++++-------------
+ tools/pack_b64.py          |  11 +++++++++
+ tools/process.py           |  15 +++++++++----
+ 11 files changed, 68 insertions(+), 20 deletions(-)
+555:const loader = new GLTFLoader(manager);
+571:  const b64 = window.__GLB_B64 && window.__GLB_B64[n];
+574:  delete window.__GLB_B64[n];
+578:const load = async (n) => {
+chat2html.py
+inspect.py
+pack_b64.py
+preview.py
+preview2.py
+process.py
+shot.mjs
+(window.__GLB_B64=window.__GLB_B64||{})["shell.glb"]="Z2xURgIAAACM5RUAgAUAAEpTT057ImFzc2V0Ijp7ImdlbmVyYXRvciI6Iktocm9ub3MgZ2xURiBCbGVuZGVyIEkvTyB2NS4zLjQzIiwidmVyc2lvbiI6IjIuMCJ9LCJzY2VuZSI6MCwic2Nlbm
+```
+
+
+**Tool Call: cat tools/pack_b64.py; sed -n 550,600p index.html; git diff 05b489a 239ee48 -- tools/process.py**
+Status: Completed
+
+Terminal:
+```
+#!/usr/bin/env python3
+"""Wrap each assets/*.glb as a classic script (assets/<name>.js) holding base64 so index.html loads from file://."""
+import base64
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent / "assets"
+for glb in sorted(root.glob("*.glb")):
+    b64 = base64.b64encode(glb.read_bytes()).decode("ascii")
+    out = glb.with_name(glb.name + ".js")
+    out.write_text(f'(window.__GLB_B64=window.__GLB_B64||{{}})["{glb.name}"]="{b64}";\n', encoding="utf-8")
+    print(f"{out.name}: {out.stat().st_size / 1e6:.2f} MB")
+}
+
+// ---------------------------------------------------------------- loading
+const manager = new THREE.LoadingManager();
+manager.onProgress = (u, l, t) => { document.getElementById('prog').textContent = Math.round(l / t * 100) + '%'; };
+const loader = new GLTFLoader(manager);
+const MODELS = ['guppy_male.glb', 'guppy_female.glb', 'seaweed.glb', 'seaweed2.glb', 'octopus.glb', 'lobster.glb', 'shell.glb'];
+let fileLoaded = 0;
+function b64ToBuffer(b64) {
+  const bin = atob(b64), len = bin.length, bytes = new Uint8Array(len);
+  for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+  return bytes.buffer;
+}
+async function loadFromScript(n) {
+  await new Promise((ok, no) => {
+    const sc = document.createElement('script');
+    sc.src = 'assets/' + n + '.js';
+    sc.onload = ok;
+    sc.onerror = () => no(new Error('Failed to load assets/' + n + '.js'));
+    document.head.appendChild(sc);
+  });
+  const b64 = window.__GLB_B64 && window.__GLB_B64[n];
+  if (!b64) throw new Error('Missing base64 data for ' + n);
+  const buf = b64ToBuffer(b64);
+  delete window.__GLB_B64[n];
+  document.getElementById('prog').textContent = Math.round(++fileLoaded / MODELS.length * 100) + '%';
+  return loader.parseAsync(buf, '');
+}
+const load = async (n) => {
+  if (location.protocol === 'file:') return loadFromScript(n);
+  for (let i = 0; ; i++) { try { return await loader.loadAsync('assets/' + n); } catch (e) { if (i >= 3) throw e; await new Promise(r => setTimeout(r, 400 * (i + 1))); } }
+};
+
+function firstMesh(root) { let m = null; root.traverse(o => { if (o.isMesh && !m) m = o; }); return m; }
+function bakedGeometry(gltf) {
+  gltf.scene.updateMatrixWorld(true);
+  const mesh = firstMesh(gltf.scene);
+  const g = mesh.geometry.clone(); g.applyMatrix4(mesh.matrixWorld);
+  return { geometry: g, material: mesh.material };
+}
+function bakedMeshes(gltf) {
+  gltf.scene.updateMatrixWorld(true);
+  const out = [];
+  gltf.scene.traverse(o => { if (o.isMesh) { const g = o.geometry.clone(); g.applyMatrix4(o.matrixWorld); out.push({ geometry: g, material: o.material }); } });
+  return out;
+}
+function litFromScan(mat, rough = 0.6) {
+  return new THREE.MeshStandardMaterial({ map: mat.map, roughness: rough, metalness: 0.0, side: THREE.DoubleSide });
+}
+
+const HUE_GLSL = 'uniform float uHue; uniform float uSat; vec3 hueShift(vec3 c, float a){ const vec3 k = vec3(0.57735); float ca = cos(a); vec3 r = c*ca + cross(k,c)*sin(a) + k*dot(k,c)*(1.0-ca); float l = dot(r, vec3(0.299,0.587,0.114)); return mix(vec3(l), r, uSat); }';
+diff --git a/tools/process.py b/tools/process.py
+index 741d82c..8acae9e 100644
+--- a/tools/process.py
++++ b/tools/process.py
+@@ -21,15 +21,22 @@ bpy.ops.object.join()
+ ob=bpy.context.view_layer.objects.active
+ for o in list(bpy.data.objects):
+     if o!=ob: bpy.data.objects.remove(o)
+-n=len(ob.data.polygons)
+-if n>target:
+-    m=ob.modifiers.new('d','DECIMATE'); m.ratio=target/n
+-    bpy.ops.object.modifier_apply(modifier='d')
+ # normalize: center xz, bottom at 0 (blender z-up), longest side=1
+ bb=[ob.matrix_world@mathutils.Vector(c) for c in ob.bound_box]
+ mn=mathutils.Vector([min(v[i] for v in bb) for i in range(3)]); mx=mathutils.Vector([max(v[i] for v in bb) for i in range(3)])
+ size=max(mx-mn); c=(mn+mx)/2
+ ob.data.transform(mathutils.Matrix.Scale(1/size,4)@mathutils.Matrix.Translation(-mathutils.Vector((c.x,c.y,mn.z))))
++# weld coincident vertices (e.g. disconnected triangle-soup exports) before decimating
++before_v=len(ob.data.vertices)
++bpy.ops.object.mode_set(mode='EDIT')
++bpy.ops.mesh.select_all(action='SELECT')
++bpy.ops.mesh.remove_doubles(threshold=1e-5)
++bpy.ops.object.mode_set(mode='OBJECT')
++print("WELDED verts", before_v, "->", len(ob.data.vertices))
++n=len(ob.data.polygons)
++if n>target:
++    m=ob.modifiers.new('d','DECIMATE'); m.ratio=target/n
++    bpy.ops.object.modifier_apply(modifier='d')
+ bpy.ops.object.shade_smooth()
+ for img in bpy.data.images:
+     if img.size[0]>texmax: img.scale(texmax,texmax)
+```
+
+
+**Tool Call: mkdir -p models/bengal_cat && unzip -oq bengal-cat.zip -d models/bengal_cat && mv bengal-cat.zip models/ && blender -b --factory-startup -P tools/inspect.py -- "$PWD/models/bengal_cat/source/BengalCat.glb" 2>/dev/null | sed -n '/^FILE/,$p' | grep -v "^Blender"**
+Status: Completed
+
+Terminal:
+```
+FILE BengalCat.glb
+  mesh Mesh_0 faces=98498 mats=['Material_0'] parent=None
+  TOTAL faces 98498 bbox (-0.559, -0.728, -0.958) (0.57, 0.744, 0.958)
+  armatures []
+  actions []
+  shapekeys []
+  images [('Image_0', (2048, 2048)), ('Image_1', (2048, 2048)), ('Image_2', (2048, 2048))]
+```
+
+
+**Tool Call: blender -b --factory-startup -P tools/process.py -- "$PWD/models/bengal_cat/source/BengalCat.glb" "$PWD/assets/cat.glb" 50000 2048 2>&1 | grep -E "RESULT|WELDED|Error"; ls -la assets/cat.glb && blender -b --factory-startup -P tools/preview2.py -- "$PWD/assets/cat.glb" /tmp/aqprev/cat 2>/dev/null | grep BBOX; python3 -c "
+from PIL import Image
+W=Image.new('RGB',(600,900))
+for i,k in enumerate(['px','nz_top','ny']): W.paste(Image.open(f'/tmp/aqprev/cat_{k}.png').convert('RGB'),(0,i*300))
+W.save('/tmp/aqprev/catsheet.png')"**
+Status: Completed
+
+Terminal:
+```
+WELDED verts 58053 -> 49241
+RESULT faces 50000 dims (0.589, 0.768, 1.0)
+-rw-r--r--@ 1 haraldbeker  staff  10249760 Dec 20 20:24 assets/cat.glb
+BBOX (-0.2946, -0.3843, -0.0) (0.2947, 0.3841, 0.9999)
+```
+
+
+**Tool Call: Read /tmp/aqprev/catsheet.png**
+Status: Completed
+
+`Image`
+
+## Assistant
+
+Die Katze blickt in Richtung +Z, der Kopf sitzt oben. Für die Kopfdrehung brauche ich noch eine vollständige Seitenansicht mit Maßstab, um die Halshöhe zu finden:
+
+**Tool Call: blender -b --factory-startup --python-expr "
+import bpy, math
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath='assets/cat.glb')
+sc=bpy.context.scene; sc.render.engine='BLENDER_WORKBENCH'; sc.display.shading.color_type='TEXTURE'
+sc.render.resolution_x=sc.render.resolution_y=500
+cam=bpy.data.objects.new('c',bpy.data.cameras.new('c')); sc.collection.objects.link(cam); sc.camera=cam
+cam.data.type='ORTHO'; cam.data.ortho_scale=1.1
+cam.location=(3,0,0.5); cam.rotation_euler=(math.pi/2,0,math.pi/2)
+sc.render.filepath='/tmp/aqprev/cat_side.png'; bpy.ops.render.render(write_still=True)
+ob=[o for o in bpy.data.objects if o.type=='MESH'][0]
+vs=[ob.matrix_world@v.co for v in ob.data.vertices]
+for z0 in [0.6,0.65,0.7,0.75,0.8,0.85,0.9]:
+  sl=[v for v in vs if abs(v.z-z0)<0.01]
+  if sl: print('z',z0,'y range',round(min(v.y for v in sl),3),round(max(v.y for v in sl),3),'x range',round(min(v.x for v in sl),3),round(max(v.x for v in sl),3))
+" 2>/dev/null | grep "^z"**
+Status: Completed
+
+Terminal:
+```
+z 0.6 y range -0.215 0.264 x range -0.294 0.12
+z 0.65 y range -0.374 0.204 x range -0.289 0.052
+z 0.7 y range -0.377 0.102 x range -0.28 0.024
+z 0.75 y range -0.376 0.063 x range -0.29 0.001
+z 0.8 y range -0.354 0.015 x range -0.293 0.006
+z 0.85 y range -0.337 -0.023 x range -0.282 -0.002
+z 0.9 y range -0.315 -0.07 x range -0.285 -0.005
+```
+
+
+**Tool Call: Read /tmp/aqprev/cat_side.png**
+Status: Completed
+
+`Image`
+
+**Tool Call: blender -b --factory-startup --python-expr "
+import bpy, mathutils
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.import_scene.gltf(filepath='assets/cat.glb')
+ob=[o for o in bpy.data.objects if o.type=='MESH'][0]
+vs=[ob.matrix_world@v.co for v in ob.data.vertices]
+P0=mathutils.Vector((0,-0.08,0.66)); ax=mathutils.Vector((0,-0.707,0.707))
+for th in [0.0,0.05,0.1]:
+  h=[v for v in vs if (v-P0).dot(ax)>th]
+  c=sum(h,mathutils.Vector())/len(h)
+  print('th',th,'n',len(h),'centroid',tuple(round(x,3) for x in c),'zmin',round(min(v.z for v in h),3),'xr',round(min(v.x for v in h),3),round(max(v.x for v in h),3))
+" 2>/dev/null | grep "^th"**
+Status: Completed
+
+Terminal:
+```
+th 0.0 n 9310 centroid (-0.142, -0.209, 0.79) zmin 0.527 xr -0.293 0.029
+th 0.05 n 8265 centroid (-0.141, -0.224, 0.802) zmin 0.601 xr -0.293 0.028
+th 0.1 n 7144 centroid (-0.14, -0.242, 0.814) zmin 0.652 xr -0.293 0.028
+```
+
+
+## Assistant
+
+Der Kopf liegt bei etwa (x −0,14, Höhe 0,8), die Katze schaut nach +Z. Als Nächstes schaue ich mir an, wo in der Szene Unterschrank, Guppy-Schwarm und Animationsschleife definiert sind:
+
+**Tool Call: grep -nE "cabinet|stand|Cabinet|floor|guppySchool =|function makeSchool|class School|patchMaterial\(|function patchMaterial|renderer.setAnimationLoop|function animate|requestAnimationFrame|uTime|const MODELS|await Promise.all|credits|Credits" index.html | head -50**
+Status: Completed
+
+Terminal:
+```
+28:  #credits { position: fixed; right: 16px; bottom: 14px; max-width: 460px; background: rgba(8,16,20,.9); border: 1px solid rgba(160,200,215,.25); border-radius: 8px; padding: 12px 16px; font-size: 12.5px; line-height: 1.5; display: none; }
+29:  #credits a { color: #8fd0e8; }
+30:  #credits h3 { margin: 0 0 6px; font-size: 13px; font-weight: 600; }
+46:  <button id="bCredits">Credits</button>
+49:<div id="credits">
+81:function hash3(x, y, z) { const s = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return s - Math.floor(s); }
+83:  const xi = Math.floor(x), yi = Math.floor(y), zi = Math.floor(z);
+158:  float c = causticPattern(vWPos.xz, uTime);
+163:function patchMaterial(mat, o = {}) {
+167:    sh.uniforms.uTime = U.time;
+171:      .replace('#include <common>', '#include <common>\nuniform float uTime;\nvarying vec3 vWPos;\nvarying vec3 vWNrm;\n' + vHead)
+184:      .replace('#include <common>', '#include <common>\nuniform float uTime;\nuniform float uCaustic;\nvarying vec3 vWPos;\nvarying vec3 vWNrm;\n' + CAUSTIC_GLSL + fHead)
+200:  transformed.x += (sin(uTime * 1.1 + ph + hh * 2.5) * 0.7 + sin(uTime * 2.3 + ph * 1.7) * 0.3) * uAmp * kk;
+201:  transformed.z += cos(uTime * 0.9 + ph * 1.3 + hh * 2.0) * uAmp * 0.6 * kk;
+232:  // cabinet
+235:  // room floor
+236:  const floor = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.MeshStandardMaterial({ color: 0x030405, roughness: 0.9, fog: false }));
+237:  floor.rotation.x = -Math.PI / 2; floor.position.y = -0.78; g.add(floor);
+253:  // skirt down to the floor at the front so the cross-section is visible
+268:  const mat = patchMaterial(new THREE.MeshStandardMaterial({ map: tex, roughness: 0.95 }), { key: 'sand', caustic: 2.2 });
+306:const rockMat = patchMaterial(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.92 }), { key: 'rock', caustic: 1.8 });
+318:  const barkMat = patchMaterial(new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85 }), { key: 'wood', caustic: 1.6 });
+366:  return patchMaterial(new THREE.MeshStandardMaterial(Object.assign({ vertexColors: true, roughness: 0.55, side: THREE.DoubleSide }, extra)),
+462:  return patchMaterial(new THREE.MeshStandardMaterial({ roughness: 0.3, metalness: 0.25, side: THREE.DoubleSide }), {
+468:      transformed.x += sin(uTime * 12.0 + aPhase - position.z * 6.5) * 0.09 * bend;
+469:      transformed.x += sin(uTime * 2.0 + aPhase) * 0.012;`,
+498:class School {
+533:      const floorY = Math.max(b.y[0], sandH(f.pos.x, f.pos.z) + 0.06);
+534:      if (f.pos.y < floorY + mg) acc.y += (floorY + mg - f.pos.y) * k; if (f.pos.y > b.y[1] - mg) acc.y -= (f.pos.y - b.y[1] + mg) * k;
+556:const MODELS = ['guppy_male.glb', 'guppy_female.glb', 'seaweed.glb', 'seaweed2.glb', 'octopus.glb', 'lobster.glb', 'shell.glb'];
+603:  const [gMale, gFemale, gWeed, gWeed2, gOcto, gLob, gShell] = await Promise.all(MODELS.map(load));
+621:    const pm = new THREE.InstancedMesh(pg, patchMaterial(new THREE.MeshStandardMaterial({ roughness: 0.8, vertexColors: true }), { key: 'pebble', caustic: 1.8 }), 420);
+638:    patchMaterial(mat, { key: 'weed', uniforms: { uAmp: { value: 0.16 } }, vHead: 'uniform float uAmp;', vDeform: SWAY_V, caustic: 1.3 });
+661:    uniforms: { uTime: U.time }, transparent: true, depthWrite: false, side: THREE.DoubleSide,
+662:    vertexShader: `uniform float uTime; varying vec3 vW; varying vec3 vN;
+663:      float wh(vec2 p){ return 0.0035*sin(p.x*14.0+uTime*1.3)+0.003*sin(p.y*17.0-uTime*1.1)+0.0018*sin((p.x+p.y)*29.0+uTime*2.1)+0.001*sin((p.x-p.y)*47.0-uTime*2.7); }
+667:    fragmentShader: `uniform float uTime; varying vec3 vW; varying vec3 vN;
+671:        float spark = pow(max(0.0, 1.0 - abs(dot(vN.xz, vec2(60.0)) - floor(dot(vN.xz, vec2(60.0))) - 0.5)*2.0), 12.0);
+679:    uniforms: { uTime: U.time }, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+681:    fragmentShader: `uniform float uTime; varying vec2 vUv; varying vec3 vWp; varying vec3 vNw;
+682:      void main(){ float a = pow(vUv.y, 1.6) * 0.07 * (0.55 + 0.45*sin(uTime*0.6 + vWp.x*9.0));
+684:        a *= 0.6 + 0.4*sin(vUv.x*40.0 + uTime*0.4);
+709:  const guppySchool = new School({ sep: 0.05, view: 0.18, minV: 0.05, maxV: 0.12, bounds: { x: [XMIN + 0.08, XMAX - 0.08], y: [0.18, 0.62], z: [ZMIN + 0.1, ZMAX - 0.06] } });
+723:          return patchMaterial(c, { key: 'guppy', uniforms: uni, fHead: HUE_GLSL, fColor: 'diffuseColor.rgb = hueShift(diffuseColor.rgb, uHue);', caustic: 0.7 });
+760:    const octoMeshes = bakedMeshes(gOcto).map(({ geometry, material }) => { const mat = patchMaterial(litFromScan(material, 0.38), {
+764:        float w1 = sin(uTime * 4.2 - position.x * 10.0 + armAng * 2.0);
+765:        float w2 = cos(uTime * 3.0 - position.x * 8.0 + armAng * 3.0);
+769:        float breath = 1.0 + 0.07 * sin(uTime * 3.4) * m;
+773:        float mott = sin(vWPos.x * 160.0 + uTime * 0.6) * sin(vWPos.z * 140.0 - uTime * 0.45) * sin(vWPos.y * 120.0);
+774:        vec3 tint = mix(vec3(1.35, 0.78, 0.58), vec3(1.15, 0.6, 0.45), 0.5 + 0.5 * sin(uTime * 0.3));
+```
+
+
+**Tool Call: sed -n 160,195p index.html; sed -n 222,262p index.html; sed -n 498,505p index.html; sed -n 49,60p index.html**
+Status: Completed
+
+Terminal:
+```
+  outgoingLight += diffuseColor.rgb * c * up * depthAtt * inside * uCaustic;
+}`;
+
+function patchMaterial(mat, o = {}) {
+  const { key = 'base', uniforms = {}, vHead = '', vDeform = '', fHead = '', fColor = '', caustic = 1.6 } = o;
+  const uC = { value: caustic };
+  mat.onBeforeCompile = (sh) => {
+    sh.uniforms.uTime = U.time;
+    sh.uniforms.uCaustic = uC;
+    for (const k in uniforms) sh.uniforms[k] = uniforms[k];
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', '#include <common>\nuniform float uTime;\nvarying vec3 vWPos;\nvarying vec3 vWNrm;\n' + vHead)
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\n' + vDeform)
+      .replace('#include <project_vertex>', `
+        {
+          mat4 mw = modelMatrix;
+          #ifdef USE_INSTANCING
+            mw = modelMatrix * instanceMatrix;
+          #endif
+          vWPos = (mw * vec4(transformed, 1.0)).xyz;
+          vWNrm = normalize(mat3(mw) * objectNormal);
+        }
+        #include <project_vertex>`);
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <common>', '#include <common>\nuniform float uTime;\nuniform float uCaustic;\nvarying vec3 vWPos;\nvarying vec3 vWNrm;\n' + CAUSTIC_GLSL + fHead)
+      .replace('#include <map_fragment>', '#include <map_fragment>\n' + fColor)
+      .replace('#include <opaque_fragment>', CAUSTIC_APPLY + '\n#include <opaque_fragment>');
+  };
+  mat.customProgramCacheKey = () => key;
+  mat.needsUpdate = true;
+  return mat;
+}
+
+const SWAY_V = /* glsl */`
+  float ph = 0.0;
+  #ifdef USE_INSTANCING
+  for (const y of [0.008, H - 0.006]) {
+    rimBox(TANK.w + 0.04, 0.022, 0.02, 0, y, ZMAX + 0.01);
+    rimBox(TANK.w + 0.04, 0.022, 0.02, 0, y, ZMIN - 0.01);
+    rimBox(0.02, 0.022, TANK.d + 0.04, XMIN - 0.01, y, 0);
+    rimBox(0.02, 0.022, TANK.d + 0.04, XMAX + 0.01, y, 0);
+  }
+  // light hood
+  rimBox(TANK.w + 0.06, 0.03, TANK.d + 0.06, 0, H + 0.05, 0);
+  const led = new THREE.Mesh(new THREE.PlaneGeometry(TANK.w * 0.9, 0.04), new THREE.MeshBasicMaterial({ color: 0xeef6ff }));
+  led.rotation.x = Math.PI / 2; led.position.set(0, H + 0.034, 0); g.add(led);
+  // cabinet
+  const cab = new THREE.Mesh(new THREE.BoxGeometry(TANK.w + 0.1, 0.78, TANK.d + 0.1), new THREE.MeshStandardMaterial({ color: 0x15110d, roughness: 0.55, fog: false }));
+  cab.position.y = -0.39 - 0.001; cab.receiveShadow = true; g.add(cab);
+  // room floor
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), new THREE.MeshStandardMaterial({ color: 0x030405, roughness: 0.9, fog: false }));
+  floor.rotation.x = -Math.PI / 2; floor.position.y = -0.78; g.add(floor);
+  // aquarium background (deep blue gradient behind the back glass)
+  const bgMat = new THREE.ShaderMaterial({
+    uniforms: {}, fog: false,
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+    fragmentShader: 'varying vec2 vUv; void main(){ vec3 top = vec3(0.025,0.14,0.21); vec3 bot = vec3(0.002,0.012,0.022); float g = smoothstep(0.0,1.0,vUv.y); vec3 c = mix(bot, top, g) * (0.65 + 0.35*sin(vUv.x*3.14159)); gl_FragColor = vec4(c,1.0); }'
+  });
+  const bg = new THREE.Mesh(new THREE.PlaneGeometry(TANK.w + 0.02, H), bgMat); bg.position.set(0, H / 2, ZMIN - 0.025); g.add(bg);
+  return g;
+}
+
+function buildSand() {
+  const geo = new THREE.PlaneGeometry(TANK.w, TANK.d, 360, 160);
+  geo.rotateX(-Math.PI / 2);
+  const p = geo.attributes.position;
+  for (let i = 0; i < p.count; i++) p.setY(i, sandH(p.getX(i), p.getZ(i)));
+  // skirt down to the floor at the front so the cross-section is visible
+  geo.computeVertexNormals();
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1024;
+  const cx = cv.getContext('2d');
+  cx.fillStyle = '#a08a64'; cx.fillRect(0, 0, 1024, 1024);
+  const cols = ['#d8c8a2', '#8e7a58', '#cdb48a', '#6c5d45', '#efe4c8', '#a48d66', '#5a4c3a', '#c2a070'];
+  for (let i = 0; i < 160000; i++) {
+    cx.fillStyle = cols[(Math.random() * cols.length) | 0];
+    const r = Math.random() < 0.97 ? rand(0.6, 1.6) : rand(2, 3.5);
+    cx.globalAlpha = rand(0.35, 0.95);
+class School {
+  constructor(opts) {
+    Object.assign(this, { sep: 0.05, view: 0.16, minV: 0.05, maxV: 0.13, bounds: { x: [XMIN + 0.1, XMAX - 0.1], y: [0.12, 0.64], z: [ZMIN + 0.08, ZMAX - 0.08] } }, opts);
+    this.fish = []; this.goal = new THREE.Vector3(); this.goalT = 0; this.pickGoal();
+  }
+  pickGoal() {
+    const b = this.bounds;
+    this.goal.set(rand(b.x[0] + 0.1, b.x[1] - 0.1), rand(b.y[0] + 0.05, b.y[1] - 0.05), rand(b.z[0] + 0.05, b.z[1] - 0.05));
+<div id="credits">
+  <h3>3D models (Sketchfab)</h3>
+  Guppy, male: <a href="https://sketchfab.com/3d-models/21e14e4b961e406385539f79eacdb1dc" target="_blank">"Guppy Fish"</a> by BlueMesh, CC BY 4.0<br>
+  Guppy, female: <a href="https://sketchfab.com/3d-models/feab250d4ab544de8eb7fda9fc1c2978" target="_blank">"Guppy ♀"</a> by Nestaeric, CC BY 4.0<br>
+  Plants: <a href="https://sketchfab.com/3d-models/6a07131b52b34d8992861d3c3ba82a29" target="_blank">"Claret Tall Seaweed"</a> and <a href="https://sketchfab.com/3d-models/3f11b36110704b38abafc624a8e99d9c" target="_blank">"Claret Wiggle Seaweed"</a> by Ben Laret, CC BY 4.0<br>
+  Scallop: <a href="https://sketchfab.com/3d-models/1ec6b6d013c5439bb9dc3002788d9921" target="_blank">"Scallop Shell"</a> by RISD Nature Lab, CC BY 4.0<br>
+  Octopus: <a href="https://sketchfab.com/3d-models/acf183a0a0214b58b86b6ad2eeb2eefb" target="_blank">"Long Arm Octopus, Octopus minor"</a> by ffish.asia / floraZia.com, CC0<br>
+  Lobster: <a href="https://sketchfab.com/3d-models/29a12f949a53493698568cd76baea8cc" target="_blank">"Japanese Spiny Lobster"</a> by ffish.asia / floraZia.com, CC0<br>
+  Models were decimated and re-textured for real-time use. Zebrafish, sand, rocks, wood, grasses, water and light are procedural.
+</div>
+<div id="err"></div>
+```

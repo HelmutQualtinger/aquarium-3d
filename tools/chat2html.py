@@ -3,8 +3,13 @@
 
 Usage: python3 tools/chat2html.py prompt.md [prompt.html]
 Needs pandoc for the Markdown -> HTML conversion of each block.
+
+prompt.md has no timestamps for user messages. Date and time come from the Claude Code session logs of this project
+(~/.claude/projects/<project>/*.jsonl). The logs also tell real turns apart from chat excerpts quoted in tool output.
+Without logs only the "dd.mm.yyyy, hh:mm Uhr" line at the top of an answer is used.
 """
-import html, re, subprocess, sys
+import html, json, re, subprocess, sys
+from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -14,20 +19,110 @@ lines = src.read_text(encoding='utf-8').split('\n')
 
 HEADER = re.compile(r'^## (User|Assistant|Message from .*)\s*$')
 
-# ---------------------------------------------------------------- split into turns (ignore headers inside code fences)
-turns, cur, fence = [], None, False
-for ln in lines:
+# ---------------------------------------------------------------- session logs -> ordered events (kind, key, local time)
+def norm(t):
+    return ' '.join(t.split())[:80]
+
+def load_events():
+    project = Path.home() / '.claude/projects' / re.sub(r'[^A-Za-z0-9]', '-', str(src.resolve().parent))
+    sessions = []
+    for f in project.glob('*.jsonl'):
+        ev = []
+        for raw in f.read_text(encoding='utf-8').splitlines():
+            try:
+                d = json.loads(raw)
+            except ValueError:
+                continue
+            if d.get('type') not in ('user', 'assistant') or d.get('isSidechain') or d.get('isMeta'):
+                continue
+            when = datetime.fromisoformat(d['timestamp'].replace('Z', '+00:00')).astimezone()
+            content = d['message']['content']
+            if isinstance(content, str):
+                content = [{'type': 'text', 'text': content}]
+            for c in content:
+                if c['type'] == 'text':
+                    ev.append((d['type'], norm(c['text']), when))
+                elif c['type'] == 'thinking':
+                    ev.append(('thinking', norm(c['thinking']), when))
+                elif c['type'] == 'tool_use':
+                    i = c['input']
+                    if c['name'] == 'Bash':
+                        ev.append(('tool', norm(i.get('command', '').split('\n')[0]), when))
+                    else:
+                        ev.append(('tool', norm(c['name'] + ' ' + Path(i.get('file_path', '')).name), when))
+                    if c['name'] in ('SendMessage', 'Agent'):
+                        ev.append(('message', norm(str(i.get('message') or i.get('prompt') or '')), when))
+        if ev:
+            sessions.append(ev)
+    return [e for ev in sorted(sessions, key=lambda ev: ev[0][2]) for e in ev]
+
+events, pos = load_events(), 0
+
+def find(kind, key):
+    """Time of the next matching event after the previous match, or None."""
+    global pos
+    if key:
+        for n in range(pos, len(events)):
+            if events[n][0] == kind and events[n][1] == key:
+                pos = n + 1
+                return events[n][2]
+    return None
+
+def tool_key(ln):
+    head = ln[len('**Tool Call:'):].strip().removesuffix('**')
+    m = re.match(r'(Read|Write|Edit|NotebookEdit) (.+?)(?: \(\d+ - \d+\))?$', head)
+    return norm(m.group(1) + ' ' + Path(m.group(2)).name if m else head)
+
+def header_time(role, n):
+    """Match the header in line n by the content that follows it."""
+    global pos
+    k = n + 1
+    while k < len(lines) and not lines[k].strip():
+        k += 1
+    if k >= len(lines):
+        return None
+    if role == 'Assistant' and lines[k].startswith('**Tool Call:'):
+        save = pos; when = find('tool', tool_key(lines[k])); pos = save  # matched again when the tool line is reached
+        return when
+    kind = {'User': 'user', 'Assistant': 'assistant'}.get(role, 'message')
+    if role == 'Assistant' and lines[k].strip() == '<thinking>':
+        kind = 'thinking'; k += 1
+    e = k
+    while e < len(lines) and not (HEADER.match(lines[e]) or lines[e].startswith('**Tool Call:')
+                                  or lines[e].strip() in ('<thinking>', '</thinking>')):
+        e += 1
+    return find(kind, norm('\n'.join(lines[k:e])))
+
+# ---------------------------------------------------------------- split into turns
+turns, cur, fence, tool_time, skipped = [], None, False, {}, []
+for n, ln in enumerate(lines):
     if ln.lstrip().startswith('```'):
         fence = not fence
-    m = HEADER.match(ln) if not fence else None
+    m = HEADER.match(ln)
+    when = None
+    if m and events:
+        when = header_time(m.group(1), n)
+        if when is None:
+            skipped.append(n + 1)  # quoted chat excerpt, stays part of the current turn
+            m = None
+    elif m and fence:
+        m = None
     if m:
-        cur = {'role': m.group(1), 'lines': []}
+        cur = {'role': m.group(1), 'lines': [], 'when': when}
         turns.append(cur)
     elif cur is not None:
+        if ln.startswith('**Tool Call:'):
+            if events:
+                when = find('tool', tool_key(ln))
+                if when is None:
+                    skipped.append(n + 1)
+                    ln = '\u200b' + ln  # quoted tool call: keep it as plain output
+                else:
+                    tool_time[cur['role'], len(turns), len(cur['lines'])] = when
         cur['lines'].append(ln)
 
 # ---------------------------------------------------------------- split each turn into text / thinking / tool segments
-def segments(body):
+def segments(body, role, number):
     segs, buf, i = [], [], 0
     def flush():
         if any(l.strip() for l in buf):
@@ -54,21 +149,21 @@ def segments(body):
                 b = body[k]
                 if b.lstrip().startswith('```'):
                     f = not f
-                if not f and (b.startswith('**Tool Call:') or b.strip() == '<thinking>'):
+                if (events or not f) and (b.startswith('**Tool Call:') or b.strip() == '<thinking>'):
                     break
                 out.append(b); k += 1
             status = ''
             for n, o in enumerate(out):
                 if o.startswith('Status:'):
                     status = o.split(':', 1)[1].strip(); out.pop(n); break
-            segs.append(('tool', '\n'.join(head).strip(), status, '\n'.join(out)))
+            segs.append(('tool', '\n'.join(head).strip(), status, '\n'.join(out), tool_time.get((role, number, i))))
             i = k; continue
         buf.append(ln); i += 1
     flush()
     return segs
 
-for t in turns:
-    t['segs'] = segments(t['lines'])
+for number, t in enumerate(turns, 1):
+    t['segs'] = segments(t['lines'], t['role'], number)
 
 # ---------------------------------------------------------------- markdown -> html via pandoc (parallel)
 jobs = {}
@@ -80,6 +175,11 @@ for t in turns:
             jobs[s[3]] = None
 
 def pandoc(md):
+    # tool output is one fenced block that may itself contain fences: escape it verbatim
+    m = re.match(r'\s*(Terminal:|Diff: [^\n]*)\n```[^\n]*\n(.*)\n```\s*$', md, flags=re.S)
+    if m:
+        text = m.group(2).replace('\u200b**Tool Call:', '**Tool Call:')
+        return f'<p>{html.escape(m.group(1))}</p><pre><code>{html.escape(text)}</code></pre>'
     r = subprocess.run(['pandoc', '-f', 'gfm', '-t', 'html', '--wrap=none'], input=md, capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else '<pre>' + html.escape(md) + '</pre>'
 
@@ -98,8 +198,11 @@ def plain(md, n=140):
     return (s[:n] + '…') if len(s) > n else s
 
 def stamp(md):
-    m = re.search(r'\d\d\.\d\d\.\d{4}, (\d\d:\d\d) Uhr', md)
-    return m.group(1) if m else ''
+    m = re.match(r'\s*(\d\d\.\d\d\.\d{4}, \d\d:\d\d) Uhr', md)
+    return datetime.strptime(m.group(1), '%d.%m.%Y, %H:%M') if m else None
+
+WEEKDAYS = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag']
+days = []  # [label, [turn html], number of requests]
 
 parts = []
 n_user = n_asst = n_tool = 0
@@ -120,7 +223,7 @@ for idx, t in enumerate(turns):
         label = 'Nachricht'
     preview = plain(first) or (f'{len(tools)} Tool-Aufruf' + ('e' if len(tools) != 1 else '') if tools else '…')
     meta = []
-    if stamp(first): meta.append(stamp(first))
+    when = t['when'] or stamp(first)
     if tools: meta.append(f'🔧 {len(tools)}')
     body = []
     for s in t['segs']:
@@ -129,22 +232,32 @@ for idx, t in enumerate(turns):
         elif s[0] == 'thinking':
             body.append(f'<details class="think"><summary>💭 Gedanken</summary><div class="md">{jobs[s[1]]}</div></details>')
         else:
-            _, head, status, out = s
+            _, head, status, out, at = s
             first_line = head.split('\n')[0]
             short = html.escape(first_line[:120] + ('…' if len(first_line) > 120 or '\n' in head else ''))
             st = status.lower()
             badge = f'<span class="st {"ok" if st == "completed" else "err" if st == "failed" else ""}">{html.escape(status)}</span>' if status else ''
+            tm = f'<span class="tm">{at:%H:%M:%S}</span>' if at else ''
             full = f'<pre class="cmd">{html.escape(head)}</pre>' if ('\n' in head or len(first_line) > 120) else ''
             res = f'<div class="md out">{jobs[out]}</div>' if out.strip() else ''
-            body.append(f'<details class="tool"><summary><code>{short}</code>{badge}</summary>{full}{res}</details>')
+            body.append(f'<details class="tool"><summary><code>{short}</code>{badge}{tm}</summary>{full}{res}</details>')
     text_all = html.escape(' '.join(plain(x, 100000) for x in texts).lower(), quote=True)
-    parts.append(
+    day = f'{WEEKDAYS[when.weekday()]}, {when:%d.%m.%Y}' if when else (days[-1][0] if days else 'Ohne Datum')
+    if not days or days[-1][0] != day:
+        days.append([day, [], 0])
+    days[-1][2] += kind == 'user'
+    date = f'<time datetime="{when:%Y-%m-%dT%H:%M}">{when:%d.%m.%Y, %H:%M}</time>' if when else '<time>–</time>'
+    parts.append(t)
+    days[-1][1].append(
         f'<details class="turn {kind}" data-text="{text_all}">'
-        f'<summary><span class="who">{label}</span><span class="pv">{html.escape(preview)}</span>'
+        f'<summary>{date}<span class="who">{label}</span><span class="pv">{html.escape(preview)}</span>'
         f'<span class="meta">{" · ".join(meta)}</span></summary>'
         f'<div class="body">{"".join(body)}</div></details>')
 
 title = html.escape(src.stem)
+content = ''.join(
+    f'<details class="day" open><summary>{d}<span class="meta">{u} Anfragen · {len(p)} Einträge</span></summary>{"".join(p)}</details>'
+    for d, p, u in days)
 page = f'''<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
@@ -159,6 +272,12 @@ header .stats{{color:var(--mut);font-size:12px;margin-right:auto}}
 button,input{{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--code);color:var(--fg);border-radius:4px;padding:3px 8px}}
 button{{cursor:pointer}} input{{width:180px}}
 main{{max-width:1000px;margin:0 auto;padding:8px 14px 40px}}
+details.day{{margin:10px 0}}
+details.day>summary{{cursor:pointer;list-style:none;font-weight:600;padding:4px 0;display:flex;gap:8px;align-items:baseline}}
+details.day>summary::before{{content:"▸";color:var(--mut);font-size:11px}} details.day[open]>summary::before{{content:"▾"}}
+details.day>summary .meta{{font-weight:400}}
+time{{color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}}
+.tm{{margin-left:6px;font-size:11px;font-variant-numeric:tabular-nums}}
 details.turn{{border:1px solid var(--line);border-radius:4px;margin:4px 0;background:var(--asst)}}
 details.turn.user{{background:var(--user)}} details.turn.msg{{background:var(--msg)}}
 details.turn>summary{{display:flex;gap:8px;align-items:baseline;padding:4px 10px;cursor:pointer;list-style:none;white-space:nowrap;overflow:hidden}}
@@ -189,16 +308,18 @@ details.tool>summary::before,details.think>summary::before{{content:"▸ ";}} de
 <input id="q" type="search" placeholder="Suchen…">
 <button id="userOnly">Nur meine Anfragen</button>
 <button id="openAll">Alle auf</button><button id="closeAll">Alle zu</button><button id="tools">Tools auf</button></header>
-<main>{"".join(parts)}</main>
+<main>{content}</main>
 <script>
-const T=[...document.querySelectorAll('details.turn')];
-openAll.onclick=()=>T.forEach(d=>d.open=true);
-closeAll.onclick=()=>document.querySelectorAll('details').forEach(d=>d.open=false);
+const T=[...document.querySelectorAll('details.turn')],D=[...document.querySelectorAll('details.day')];
+openAll.onclick=()=>[...D,...T].forEach(d=>d.open=true);
+closeAll.onclick=()=>document.querySelectorAll('details:not(.day)').forEach(d=>d.open=false);
 let toolsOpen=false;
 tools.onclick=()=>{{toolsOpen=!toolsOpen;tools.textContent=toolsOpen?'Tools zu':'Tools auf';document.querySelectorAll('details.tool,details.think').forEach(d=>d.open=toolsOpen);if(toolsOpen)T.forEach(d=>{{if(d.querySelector('details.tool'))d.open=true}})}};
 let uo=false;
-function filt(){{const q=document.getElementById('q').value.trim().toLowerCase();T.forEach(d=>{{const hit=!q||d.dataset.text.includes(q)||d.textContent.toLowerCase().includes(q);d.classList.toggle('hide',!hit||(uo&&!d.classList.contains('user')))}})}}
+function filt(){{const q=document.getElementById('q').value.trim().toLowerCase();T.forEach(d=>{{const hit=!q||d.dataset.text.includes(q)||d.textContent.toLowerCase().includes(q);d.classList.toggle('hide',!hit||(uo&&!d.classList.contains('user')))}});D.forEach(d=>{{const any=!!d.querySelector('details.turn:not(.hide)');d.classList.toggle('hide',!any);if(q&&any)d.open=true}})}}
 q.oninput=filt; userOnly.onclick=()=>{{uo=!uo;userOnly.textContent=uo?'Alles zeigen':'Nur meine Anfragen';filt()}};
 </script></body></html>'''
-dst.write_text(page, encoding='utf-8')
+dst.write_text(page.replace('\u200b', ''), encoding='utf-8')
 print(f'{dst}  turns={len(parts)} user={n_user} assistant={n_asst} tools={n_tool}  {dst.stat().st_size//1024} KB')
+if skipped:
+    print('quoted headers / tool calls kept as content, lines:', *skipped)
