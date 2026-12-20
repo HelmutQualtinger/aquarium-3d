@@ -19,7 +19,7 @@ Interaktives 3D-Aquarium im Browser, gebaut mit [Three.js](https://threejs.org/)
 - **Guppy-Schwarm** – animierte Männchen in mehreren Farbvarianten und graue Weibchen, Schwarmverhalten
 - **Zebrabärblinge** – prozedural erzeugt, blau-goldene Längsstreifen, eigener Schwarm
 - **Lebende Jakobsmuschel** – öffnet und schließt sich, blaue Augen am Mantelrand
-- **Katze** – sitzt auf einem Beistelltisch neben dem Becken und folgt dem Guppy-Schwarm mit dem Blick; atmet, dreht bei großen Kopfwinkeln langsam den Körper mit
+- **Katze** – sitzt auf einem Hocker vor dem Becken und folgt dem Guppy-Schwarm mit dem Blick; atmet, dreht bei großen Kopfwinkeln langsam den Körper mit
 - **Pflanzen** – Seegras-Modelle und Vallisnerien, wiegen sich in der Strömung
 
 Dazu: Sand mit Rippeln, Steine, Wurzel, Wasseroberfläche von unten, Lichtmuster (Kaustiken), Lichtstrahlen, Luftblasen und Schwebeteilchen.
@@ -98,7 +98,7 @@ Acquario 3D interattivo nel browser, realizzato con [Three.js](https://threejs.o
 - **Banco di guppy** – maschi animati in diverse varianti di colore e femmine grigie, comportamento di banco
 - **Pesci zebra (Danio rerio)** – generati proceduralmente, strisce longitudinali blu e oro, banco separato
 - **Capasanta viva** – si apre e si chiude, occhi blu sul bordo del mantello
-- **Gatto** – seduto su un tavolino accanto all'acquario, segue con lo sguardo il banco di guppy; respira e, se deve girare molto la testa, ruota lentamente anche il corpo
+- **Gatto** – seduto su uno sgabello davanti all'acquario, segue con lo sguardo il banco di guppy; respira e, se deve girare molto la testa, ruota lentamente anche il corpo
 - **Piante** – modelli di alghe e vallisneria che ondeggiano nella corrente
 
 Inoltre: sabbia con increspature, rocce, radice, superficie dell'acqua vista dal basso, caustiche, raggi di luce, bolle d'aria e particelle in sospensione.

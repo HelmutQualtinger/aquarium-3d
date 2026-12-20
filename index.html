@@ -851,11 +851,16 @@ async function main() {
   bP.onclick = () => { paused = !paused; bP.textContent = paused ? 'Play' : 'Pause'; };
   bC.onclick = () => { const c = document.getElementById('credits'); c.style.display = c.style.display === 'block' ? 'none' : 'block'; };
 
-  // ------------------------------------------------ cat on a side table, watching the guppy school
+  // ------------------------------------------------ cat on a stool in front of the tank, watching the guppy school
   const cat = (() => {
-    const CAT_H = 0.34, TABLE_X = 1.2;
-    const table = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.78, 0.5), new THREE.MeshStandardMaterial({ color: 0x15110d, roughness: 0.55, fog: false }));
-    table.position.set(TABLE_X, -0.39 - 0.001, 0.02); table.receiveShadow = table.castShadow = true; scene.add(table);
+    const CAT_H = 0.34, SX = 0.5, SZ = 0.85, STOOL_TOP = -0.12;
+    const stoolMat = new THREE.MeshStandardMaterial({ color: 0x2a1f16, roughness: 0.6, fog: false });
+    const seat = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.05, 48), stoolMat);
+    seat.position.set(SX, STOOL_TOP - 0.025, SZ); seat.castShadow = seat.receiveShadow = true; scene.add(seat);
+    for (let i = 0; i < 4; i++) {
+      const a = Math.PI / 4 + i * Math.PI / 2, leg = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.012, 0.78 + STOOL_TOP - 0.05, 12), stoolMat);
+      leg.position.set(SX + Math.cos(a) * 0.14, (-0.78 + STOOL_TOP - 0.05) / 2, SZ + Math.sin(a) * 0.14); leg.castShadow = true; scene.add(leg);
+    }
     const uYaw = { value: 0 }, uPitch = { value: 0 };
     // neck pivot / head direction in model space (height normalised to 1, face towards +Z)
     const PIV = new THREE.Vector3(-0.14, 0.68, 0.10);
@@ -882,10 +887,10 @@ async function main() {
     const mesh = new THREE.Mesh(geometry, mat); mesh.castShadow = true; mesh.receiveShadow = true;
     const grp = new THREE.Group(); grp.add(mesh);
     grp.scale.setScalar(CAT_H);
-    grp.position.set(TABLE_X + 0.02, 0.0, 0.06);
-    const baseYaw = -Math.PI / 2; grp.rotation.y = baseYaw;   // face the tank (-X)
+    grp.position.set(SX, STOOL_TOP, SZ);
+    const baseYaw = Math.PI; grp.rotation.y = baseYaw;   // face the tank (-Z), back to the viewer
     scene.add(grp);
-    const lamp = new THREE.PointLight(0xffd9a8, 1.6, 2.2, 2); lamp.position.set(TABLE_X + 0.25, 0.75, 0.55); scene.add(lamp);
+    const lamp = new THREE.PointLight(0xffd9a8, 1.6, 2.2, 2); lamp.position.set(SX + 0.35, 0.35, SZ + 0.45); scene.add(lamp);
     return { grp, uYaw, uPitch, PIV, baseYaw, body: 0, yaw: 0, pitch: 0, look: new THREE.Vector3(), tmp: new THREE.Vector3() };
   })();
 
@@ -902,7 +907,7 @@ async function main() {
     const bodyT = THREE.MathUtils.clamp(c.body + yawT * 0.35, -0.6, 0.6);
     c.body += (bodyT - c.body) * (1 - Math.exp(-dt * 0.4));
     c.grp.rotation.y = c.baseYaw + c.body;
-    yawT = THREE.MathUtils.clamp(yawT, -1.1, 1.1); pitchT = THREE.MathUtils.clamp(pitchT, -0.45, 0.55);
+    yawT = THREE.MathUtils.clamp(yawT, -1.1, 1.1); pitchT = THREE.MathUtils.clamp(pitchT, -0.45, 0.75);
     const k = 1 - Math.exp(-dt * 5);
     c.yaw += (yawT - c.yaw) * k; c.pitch += (pitchT - c.pitch) * k;
     c.uYaw.value = c.yaw; c.uPitch.value = c.pitch;
@@ -911,7 +916,7 @@ async function main() {
   // camera presets for testing / quick views
   const presets = {
     front: [[0, 0.42, 2.25], [0, 0.3, 0]], close: [[0.15, 0.24, 0.85], [-0.05, 0.18, 0]],
-    top: [[0, 1.3, 1.15], [0, 0.15, 0]], cat: [[1.75, 0.35, 0.9], [0.7, 0.2, 0]], side: [[2.0, 0.45, 1.0], [0, 0.3, 0]], low: [[-0.5, 0.12, 0.9], [0, 0.22, -0.1]] };
+    top: [[0, 1.3, 1.15], [0, 0.15, 0]], cat: [[0.75, 0.08, 1.75], [0.25, 0.1, 0]], side: [[2.0, 0.45, 1.0], [0, 0.3, 0]], low: [[-0.5, 0.12, 0.9], [0, 0.22, -0.1]] };
   const cp = presets[params.get('cam')]; if (cp) { camera.position.set(...cp[0]); controls.target.set(...cp[1]); }
   const focus = params.get('focus');
   if (params.get('rotate') === '1') bR.onclick();
@@ -1012,7 +1017,7 @@ async function main() {
     else if (focus === 'shell') { p = scallop.outer.position.clone().add(new THREE.Vector3(0, 0.01, 0)); off.set(0.05, 0.07, 0.17); }
     else if (focus === 'guppy') { p = guppySchool.fish[0].pos; off.set(0.03, 0.01, 0.12); }
     else if (focus === 'zebra') { p = zebraSchool.fish[0].pos; off.set(0.0, 0.02, 0.12); }
-    else if (focus === 'cat') { p = cat.grp.position.clone().add(new THREE.Vector3(0, 0.25, 0)); off.set(0.25, 0.08, 0.55); }
+    else if (focus === 'cat') { p = cat.grp.position.clone().add(new THREE.Vector3(0, 0.25, 0)); off.set(0.3, 0.12, 0.6); }
     if (p) { controls.target.copy(p); camera.position.copy(p).add(off); }
   }
 
