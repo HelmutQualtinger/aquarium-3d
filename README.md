@@ -28,6 +28,7 @@ Dazu: Sand mit Rippeln, Steine, Wurzel, Wasseroberfläche von unten, Lichtmuster
 
 | Aktion | Steuerung |
 |---|---|
+| Guppys anlocken | Maus über das Becken bewegen – der Schwarm folgt (nach 6 s Ruhe schwimmt er wieder frei) |
 | Drehen | Linke Maustaste ziehen |
 | Zoomen | Mausrad |
 | Verschieben | Rechte Maustaste ziehen |
@@ -126,6 +127,7 @@ Inoltre: sabbia con increspature, rocce, radice, superficie dell'acqua vista dal
 
 | Azione | Comando |
 |---|---|
+| Attirare i guppy | Muovere il mouse sopra l'acquario – il banco lo segue (dopo 6 s di pausa torna a nuotare libero) |
 | Ruotare | Trascinare con il tasto sinistro |
 | Zoom | Rotellina del mouse |
 | Spostare | Trascinare con il tasto destro |

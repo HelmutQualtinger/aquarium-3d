@@ -52,7 +52,7 @@
   <button id="bPause">Pause</button>
   <button id="bCredits">Credits</button>
   <button id="bInstall" style="display:none">Install app</button>
-  <span class="hint">Drag to orbit · scroll to zoom · right-drag to pan</span>
+  <span class="hint">Move the mouse over the tank: the guppies follow · drag to orbit · scroll to zoom · right-drag to pan</span>
 </div>
 <div id="credits">
   <h3>3D models (Sketchfab)</h3>
@@ -517,6 +517,7 @@ class School {
   constructor(opts) {
     Object.assign(this, { sep: 0.05, view: 0.16, minV: 0.05, maxV: 0.13, bounds: { x: [XMIN + 0.1, XMAX - 0.1], y: [0.12, 0.64], z: [ZMIN + 0.08, ZMAX - 0.08] } }, opts);
     this.fish = []; this.goal = new THREE.Vector3(); this.goalT = 0; this.pickGoal();
+    this.follow = null;   // THREE.Vector3 while the school chases the mouse
   }
   pickGoal() {
     const b = this.bounds;
@@ -530,7 +531,9 @@ class School {
     this.fish.push(f); return f;
   }
   update(dt, extraObstacles) {
-    this.goalT -= dt; if (this.goalT < 0) this.pickGoal();
+    const chase = !!this.follow;
+    if (chase) { this.goal.lerp(this.follow, 1 - Math.exp(-dt * 6)); this.goalT = rand(2, 4); }
+    else { this.goalT -= dt; if (this.goalT < 0) this.pickGoal(); }
     const acc = new THREE.Vector3(), sep = new THREE.Vector3(), ali = new THREE.Vector3(), coh = new THREE.Vector3(), d = new THREE.Vector3();
     const b = this.bounds, m = new THREE.Matrix4(), up = new THREE.Vector3(0, 1, 0), tq = new THREE.Quaternion();
     for (const f of this.fish) {
@@ -543,7 +546,7 @@ class School {
       }
       if (n) { ali.divideScalar(n).sub(f.vel).multiplyScalar(0.9); coh.divideScalar(n).sub(f.pos).multiplyScalar(0.6); }
       acc.addScaledVector(sep, 0.35).add(ali).add(coh);
-      d.subVectors(this.goal, f.pos); acc.addScaledVector(d, 0.18);
+      d.subVectors(this.goal, f.pos); acc.addScaledVector(d, chase ? 0.9 : 0.18);
       // walls
       const k = 4.0, mg = 0.07;
       if (f.pos.x < b.x[0] + mg) acc.x += (b.x[0] + mg - f.pos.x) * k; if (f.pos.x > b.x[1] - mg) acc.x -= (f.pos.x - b.x[1] + mg) * k;
@@ -556,7 +559,7 @@ class School {
       }
       acc.y *= 0.6;
       f.vel.addScaledVector(acc, dt);
-      const sp = f.vel.length(), lo = this.minV * f.speedMul, hi = this.maxV * f.speedMul;
+      const sp = f.vel.length(), lo = this.minV * f.speedMul, hi = this.maxV * f.speedMul * (chase ? 1.8 : 1);
       if (sp < lo) f.vel.setLength(lo); else if (sp > hi) f.vel.setLength(hi);
       f.vel.y = THREE.MathUtils.clamp(f.vel.y, -f.vel.length() * 0.45, f.vel.length() * 0.45);
       f.pos.addScaledVector(f.vel, dt);
@@ -928,6 +931,30 @@ async function main() {
     const k = 1 - Math.exp(-dt * 5);
     c.yaw += (yawT - c.yaw) * k; c.pitch += (pitchT - c.pitch) * k;
     c.uYaw.value = c.yaw; c.uPitch.value = c.pitch;
+  }
+
+  // ------------------------------------------------ guppy school follows the mouse pointer
+  {
+    const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), plane = new THREE.Plane(), hit = new THREE.Vector3(), n = new THREE.Vector3();
+    const b = guppySchool.bounds, target = new THREE.Vector3();
+    let lastMove = -1e9;
+    const toTank = (e) => {
+      ndc.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+      ray.setFromCamera(ndc, camera);
+      camera.getWorldDirection(n); n.y = 0; if (n.lengthSq() < 1e-6) n.set(0, 0, -1); n.normalize();
+      plane.setFromNormalAndCoplanarPoint(n, new THREE.Vector3(0, 0.4, 0));   // vertical plane through the tank centre, facing the viewer
+      if (!ray.ray.intersectPlane(plane, hit)) return false;
+      const m = 0.12;   // only react while the pointer is over (or close to) the tank
+      if (hit.x < b.x[0] - m || hit.x > b.x[1] + m || hit.y < b.y[0] - m - 0.1 || hit.y > b.y[1] + m || hit.z < b.z[0] - m || hit.z > b.z[1] + m) return false;
+      target.set(THREE.MathUtils.clamp(hit.x, b.x[0] + 0.06, b.x[1] - 0.06), THREE.MathUtils.clamp(hit.y, b.y[0] + 0.04, b.y[1] - 0.04), THREE.MathUtils.clamp(hit.z, b.z[0] + 0.06, b.z[1] - 0.06));
+      return true;
+    };
+    renderer.domElement.addEventListener('pointermove', (e) => {
+      if (toTank(e)) { guppySchool.follow = target; lastMove = performance.now(); } else guppySchool.follow = null;
+    });
+    renderer.domElement.addEventListener('pointerleave', () => { guppySchool.follow = null; });
+    // pointer resting for a while -> the school goes back to roaming
+    setInterval(() => { if (guppySchool.follow && performance.now() - lastMove > 6000) guppySchool.follow = null; }, 500);
   }
 
   // camera presets for testing / quick views
