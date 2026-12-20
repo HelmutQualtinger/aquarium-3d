@@ -45,6 +45,23 @@ Dazu: Sand mit Rippeln, Steine, Wurzel, Wasseroberfläche von unten, Lichtmuster
 
 Beispiel: `https://helmutqualtinger.github.io/aquarium-3d/?focus=octopus`
 
+### App installieren
+
+**Web-App (PWA) – Mac, Windows, Android, iPhone/iPad:**
+- Chrome / Edge: Seite öffnen → Schaltfläche „Install app“ unten oder Installieren-Symbol in der Adressleiste
+- Safari (Mac): Ablage → „Zum Dock hinzufügen“
+- iPhone/iPad: Teilen → „Zum Home-Bildschirm“
+
+Nach dem ersten Öffnen läuft die App auch offline.
+
+**macOS-App (DMG):** [Releases](https://github.com/HelmutQualtinger/aquarium-3d/releases/latest)
+- `3D-Aquarium-…-arm64.dmg` für Apple-Silicon-Macs (M1–M4), `…-x64.dmg` für Intel-Macs
+- DMG öffnen, „3D Aquarium“ in den Programme-Ordner ziehen
+- Die App ist nicht signiert: beim ersten Start **Rechtsklick → Öffnen → Öffnen**. Falls macOS meldet, die App sei beschädigt: `xattr -dr com.apple.quarantine "/Applications/3D Aquarium.app"`
+- Läuft komplett offline, ohne Besucherzählung
+
+Desktop-App selbst bauen: `cd desktop && npm install && npm run dist`
+
 ### Lokal starten
 
 Die Modelle werden per `fetch` geladen – deshalb funktioniert ein direktes Öffnen von `index.html` (`file://`) nicht. Einen lokalen Webserver starten:
@@ -62,6 +79,8 @@ Dann im Browser öffnen: http://localhost:8765/
 |---|---|
 | `index.html` | Komplette Szene (Three.js 0.170 über CDN) |
 | `assets/` | Aufbereitete Modelle (reduziert, normiert) |
+| `desktop/` | Electron-Projekt für die macOS-App |
+| `sw.js`, `manifest.webmanifest`, `icons/` | Web-App (PWA): Offline-Speicher, Icons |
 | `tools/` | Blender-Skripte zum Prüfen, Reduzieren und Rendern der Modelle |
 | `preview.jpg` | Vorschaubild für soziale Medien |
 
@@ -124,6 +143,23 @@ Inoltre: sabbia con increspature, rocce, radice, superficie dell'acqua vista dal
 
 Esempio: `https://helmutqualtinger.github.io/aquarium-3d/?focus=octopus`
 
+### Installare l'app
+
+**Web app (PWA) – Mac, Windows, Android, iPhone/iPad:**
+- Chrome / Edge: aprire la pagina → pulsante «Install app» in basso oppure icona di installazione nella barra degli indirizzi
+- Safari (Mac): Archivio → «Aggiungi al Dock»
+- iPhone/iPad: Condividi → «Aggiungi alla schermata Home»
+
+Dopo la prima apertura l'app funziona anche offline.
+
+**App per macOS (DMG):** [Releases](https://github.com/HelmutQualtinger/aquarium-3d/releases/latest)
+- `3D-Aquarium-…-arm64.dmg` per Mac con Apple Silicon (M1–M4), `…-x64.dmg` per Mac Intel
+- Aprire il DMG e trascinare «3D Aquarium» nella cartella Applicazioni
+- L'app non è firmata: al primo avvio **clic destro → Apri → Apri**. Se macOS dice che l'app è danneggiata: `xattr -dr com.apple.quarantine "/Applications/3D Aquarium.app"`
+- Funziona completamente offline, senza conteggio dei visitatori
+
+Compilare l'app desktop: `cd desktop && npm install && npm run dist`
+
 ### Avvio in locale
 
 I modelli vengono caricati tramite `fetch`, quindi aprire `index.html` direttamente (`file://`) non funziona. Avviare un server web locale:
@@ -141,6 +177,8 @@ Poi aprire nel browser: http://localhost:8765/
 |---|---|
 | `index.html` | Scena completa (Three.js 0.170 via CDN) |
 | `assets/` | Modelli elaborati (ridotti, normalizzati) |
+| `desktop/` | Progetto Electron per l'app macOS |
+| `sw.js`, `manifest.webmanifest`, `icons/` | Web app (PWA): cache offline, icone |
 | `tools/` | Script Blender per controllare, ridurre e renderizzare i modelli |
 | `preview.jpg` | Immagine di anteprima per i social media |
 

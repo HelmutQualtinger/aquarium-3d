@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>3D Aquarium</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Aquarium">
 <meta name="description" content="Interactive 3D aquarium in the browser: octopus, spiny lobster, schools of guppies and zebrafish, living scallop, swaying plants. Built with Three.js.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="3D Aquarium">
@@ -44,6 +51,7 @@
   <button id="bRotate">Auto-rotate: off</button>
   <button id="bPause">Pause</button>
   <button id="bCredits">Credits</button>
+  <button id="bInstall" style="display:none">Install app</button>
   <span class="hint">Drag to orbit · scroll to zoom · right-drag to pan</span>
 </div>
 <div id="credits">
@@ -59,6 +67,15 @@
 </div>
 <div id="err"></div>
 
+<script>
+// PWA: offline cache + install button (only when served over http/https, not in the desktop app)
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !navigator.userAgent.includes('Electron')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  let deferred = null;
+  addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferred = e; const b = document.getElementById('bInstall'); b.style.display = ''; b.onclick = async () => { b.style.display = 'none'; deferred.prompt(); deferred = null; }; });
+  addEventListener('appinstalled', () => { document.getElementById('bInstall').style.display = 'none'; });
+}
+</script>
 <script type="module">
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';

@@ -5,3 +5,6 @@ screenshots/
 Gemini_Generated_Image_*
 prompt.md
 prompt.html
+desktop/node_modules/
+desktop/app/
+desktop/dist/

@@ -1,0 +1,39 @@
+{
+  "name": "aquarium-3d",
+  "productName": "3D Aquarium",
+  "version": "1.0.0",
+  "description": "Interactive 3D aquarium (desktop app)",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "prepare-app": "node prepare.mjs",
+    "start": "node prepare.mjs && electron .",
+    "dist": "node prepare.mjs && electron-builder --mac dmg --arm64 --x64"
+  },
+  "build": {
+    "appId": "io.github.helmutqualtinger.aquarium3d",
+    "productName": "3D Aquarium",
+    "files": [
+      "main.js",
+      "app/**"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "mac": {
+      "category": "public.app-category.entertainment",
+      "icon": "build/icon.png",
+      "target": "dmg",
+      "identity": null
+    },
+    "dmg": {
+      "title": "3D Aquarium"
+    },
+    "artifactName": "3D-Aquarium-${version}-${arch}.${ext}"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
